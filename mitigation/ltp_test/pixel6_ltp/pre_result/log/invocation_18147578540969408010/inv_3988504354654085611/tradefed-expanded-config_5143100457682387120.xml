@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<configuration>
+  <build_provider class="com.android.tradefed.build.BootstrapBuildProvider">
+    <option name="branch" value="local" />
+    <option name="build-id" value="local" />
+    <option name="collect-build-attribute" value="false" />
+    <option name="tests-dir" value="/tmp/tf-workfolder7629189005338933364/bootstrap-test-dir636555936641624073" />
+  </build_provider>
+  <target_preparer class="com.android.atest.AtestLogArtifactsUploader" />
+  <target_preparer class="com.android.tradefed.targetprep.RunCommandTargetPreparer">
+    <option name="run-command" value="device_config set_sync_disabled_for_tests persistent" />
+  </target_preparer>
+  <target_preparer class="com.android.tradefed.targetprep.FeatureFlagTargetPreparer" />
+  <device_recovery class="com.android.tradefed.device.WaitDeviceRecovery" />
+  <device_requirements class="com.android.tradefed.device.DeviceSelectionOptions" />
+  <device_options class="com.android.tradefed.device.TestDeviceOptions" />
+  <test class="com.android.tradefed.testtype.suite.AtestRunner">
+    <option name="all-abi" value="true" />
+    <option name="include-filter" value="vts_ltp_test_arm_64" />
+    <option name="include-filter" value="vts_ltp_test_arm_64_hwasan" />
+    <option name="include-filter" value="vts_ltp_test_arm_64_lowmem" />
+    <option name="include-filter" value="vts_ltp_test_arm_64_lowmem_hwasan" />
+    <option name="load-configs-with-include-filters" value="true" />
+    <option name="subprocess-report-port" value="45377" />
+    <option name="skip-loading-config-jar" value="true" />
+    <option name="test-arg" value="com.android.tradefed.testtype.AndroidJUnitTest:use-test-storage:false" />
+    <option name="test-arg" value="com.android.tradefed.testtype.AndroidJUnitTest:rerun:false" />
+    <option name="test-arg" value="com.android.tradefed.testtype.InstrumentationTest:rerun:false" />
+    <option name="test-arg" value="com.android.tradefed.testtype.python.PythonBinaryHostTest:python-options:-vv" />
+  </test>
+  <config_desc class="com.android.tradefed.config.ConfigurationDescriptor" />
+  <logger class="com.android.tradefed.log.FileLogger">
+    <option name="log-level" value="VERBOSE" />
+    <option name="log-level-display" value="VERBOSE" />
+  </logger>
+  <log_saver class="com.android.tradefed.result.ATestFileSystemLogSaver">
+    <option name="atest-log-file-path" value="/tmp/atest_result_lotus/20250928_152314_c_gof5a3/log" />
+    <option name="compress-files" value="false" />
+  </log_saver>
+  <result_reporter class="com.android.tradefed.result.SubprocessResultsReporter">
+    <option name="enable-granular-attempts" value="false" />
+    <option name="subprocess-report-port" value="45377" />
+  </result_reporter>
+  <result_reporter class="com.android.tradefed.result.ConsoleResultReporter" />
+  <result_reporter class="com.android.tradefed.result.suite.SuiteResultReporter" />
+  <cmd_options class="com.android.tradefed.command.CommandOptions">
+    <option name="early-device-release" value="false" />
+    <option name="test-tag" value="local_atest" />
+  </cmd_options>
+  <sandbox_options class="com.android.tradefed.sandbox.SandboxOptions" />
+  <retry_decision class="com.android.tradefed.retry.BaseRetryDecision" />
+  <coverage class="com.android.tradefed.testtype.coverage.CoverageOptions" />
+  <global_filters class="com.android.tradefed.config.filter.GlobalTestFilter">
+    <option name="include-filter" value="vts_ltp_test_arm_64" />
+    <option name="include-filter" value="vts_ltp_test_arm_64_hwasan" />
+    <option name="include-filter" value="vts_ltp_test_arm_64_lowmem" />
+    <option name="include-filter" value="vts_ltp_test_arm_64_lowmem_hwasan" />
+  </global_filters>
+  <skip_manager class="com.android.tradefed.result.skipped.SkipManager" />
+</configuration>

@@ -1,0 +1,23 @@
+diff -Naur mali_pixel_bck/memory_group_manager.c mali_pixel/memory_group_manager.c
+--- mali_pixel_bck/memory_group_manager.c	2025-06-12 16:32:30.337547996 +0800
++++ mali_pixel/memory_group_manager.c	2025-06-11 20:28:32.601600592 +0800
+@@ -433,6 +433,9 @@
+ 
+ 	if (p) {
+ 		update_size(mgm_dev, group_id, order, true);
++		for(int i = 0; i < (1 << order); i++){
++			__SetPageGpu(p + i);
++		}
+ 	} else {
+ 		struct mgm_groups *data = mgm_dev->data;
+ 		dev_err(data->dev, "alloc_pages failed\n");
+@@ -453,6 +456,9 @@
+ 	if (INVALID_GROUP_ID(group_id))
+ 		return;
+ 	
++	for(int i = 0; i < (1 << order); i++){
++		__ClearPageGpu(page + i);
++	}
+ 	
+ 	__free_pages(page, order);
+ 

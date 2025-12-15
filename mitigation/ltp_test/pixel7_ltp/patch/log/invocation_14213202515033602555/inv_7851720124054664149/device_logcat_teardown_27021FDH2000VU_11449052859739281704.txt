@@ -1,0 +1,479 @@
+05-27 10:04:52.020 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.020 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.020 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.020 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.020 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.020 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.020 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.020 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.021 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.021 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.021 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.021 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.021  1000 19610 19763 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=107, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10162 RequestorUid: 10162 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+05-27 10:04:52.021 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.021 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.021 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.021  1000 19610 19763 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=107, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10162 RequestorUid: 10162 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+05-27 10:04:52.021  1000 19610 19763 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=107, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10162 RequestorUid: 10162 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+05-27 10:04:52.021  1068   843   843 D THALES_HAL: SecureElement:closeChannel start
+05-27 10:04:52.021  1000 19610 19771 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 2]
+05-27 10:04:52.021  1000 19610 19763 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=107, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10162 RequestorUid: 10162 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+05-27 10:04:52.023  1000 19610 19771 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 1]
+05-27 10:04:52.023 10218 22103 22225 W RankedDispatcher: The requested voice is not available for this app identifier
+05-27 10:04:52.023 10218 22103 22225 I GoogleTTSServiceImpl: currentLocale = en-US
+05-27 10:04:52.024 radio 20148 20148 D TelephonyNetworkFactory[0]: got request NetworkRequest [ REQUEST id=107, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10162 RequestorUid: 10162 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+05-27 10:04:52.024 radio 20148 20148 D TelephonyNetworkFactory[1]: got request NetworkRequest [ REQUEST id=107, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10162 RequestorUid: 10162 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+05-27 10:04:52.024 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.024 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.024 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.024 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.024 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.024 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.024 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.024 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.024 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.024 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.024 radio 20148 20148 D TelephonyNetworkFactory[0]: onNeedNetworkFor [NetworkRequest [ REQUEST id=107, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10162 RequestorUid: 10162 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ], mPriority=20, state=UNSATISFIED, mAttachedDataNetwork=null, isMetered=true, created time=10:04:52.024, evaluation result=null] shouldApply false
+05-27 10:04:52.024 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.024 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 radio 20148 20148 D TelephonyNetworkFactory[1]: onNeedNetworkFor [NetworkRequest [ REQUEST id=107, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10162 RequestorUid: 10162 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ], mPriority=20, state=UNSATISFIED, mAttachedDataNetwork=null, isMetered=true, created time=10:04:52.025, evaluation result=null] shouldApply false
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.025 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026  1068   843   843 D THALES_HAL: SecureElement:closeChannel All Channels are closed
+05-27 10:04:52.026  1068   843   843 D THALES_HAL: SecureElement:deinitializeSE start
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.026 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.027 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.028 10162 20494 20494 I NearbyDiscovery: DiscoveryService created [CONTEXT service_id=265 ]
+05-27 10:04:52.028 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029  1068   843   843 D THALES_HAL: SecureElement:deinitializeSE end
+05-27 10:04:52.029  1068   843   843 D THALES_HAL: SecureElement:closeChannel end
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.029 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.030 10218 22103 22245 I liblog  : 3
+05-27 10:04:52.030 10218 22103 22245 I SP      : Sync for en-us succeeded in 17 ms: no changes
+05-27 10:04:52.031 10218 22103 22245 I SP      : GC for 'en-us' (10) with ttl of 0 ms took 0 ms (0/0/0)
+05-27 10:04:52.031 10218 22103 22244 I VoiceDataDownloader: Superpack download completed.
+05-27 10:04:52.031 10218 22103 22244 I VoiceDataDownloader: Download en-us Success true
+05-27 10:04:52.031 10218 22103 22244 I VoiceDataManager: Downloaded voice en-us
+05-27 10:04:52.031 10218 22103 22225 W RankedDispatcher: The requested voice is not available for this app identifier
+05-27 10:04:52.032 10218 22103 22225 I GoogleTTSServiceImpl: For default lang en-us is name en-US-language (en-us-x-iog-server)
+05-27 10:04:52.032 10250 20666 22025 I EuiccSupportPixel: OMAPI channel closed: android.se.omapi.Channel@e390b6e
+05-27 10:04:52.034 10150 20946 22247 I TextToSpeech: Setting up the connection to TTS engine...
+05-27 10:04:52.034 10150 20946 20946 I AiAiCaptions: TtsSynthesizerImpl::onInit(): status: true(0).
+05-27 10:04:52.035 10244 20337 20337 D QuickstepLauncher: Bind extra container items. ContainerId = -111
+05-27 10:04:52.035 10244 20337 20337 D SsBaseTemplateCard: No text view can be set up
+05-27 10:04:52.035 10244 20337 20337 D SsBaseTemplateCard: Passed-in item info is null
+05-27 10:04:52.035 10244 20337 20337 D SsBaseTemplateCard: Passed-in item info is null
+05-27 10:04:52.035 10244 20337 20337 D SsBaseTemplateCard: Passed-in item info is null
+05-27 10:04:52.035 10244 20337 20337 I SsBaseTemplateCard: Secondary card pane is null
+05-27 10:04:52.036 10244 20337 20337 D SsBaseTemplateCard: No text view can be set up
+05-27 10:04:52.036 10244 20337 20337 D SsBaseTemplateCard: Passed-in item info is null
+05-27 10:04:52.036 10244 20337 20337 D SsBaseTemplateCard: Passed-in item info is null
+05-27 10:04:52.036 10244 20337 20337 D SsBaseTemplateCard: Passed-in item info is null
+05-27 10:04:52.036 10244 20337 20337 I SsBaseTemplateCard: Secondary card pane is null
+05-27 10:04:52.036  root 19448 22253 I resolv  : GetAddrInfoHandler::run: {0 262144 0 983040 10178 0}
+05-27 10:04:52.039 10162 21851 22070 I cr_CronetLibraryLoader: Cronet version: 121.0.6167.71, arch: aarch64
+05-27 10:04:52.041 10218 22103 22244 I VoiceDataDownloader: getAvailableVoicesInfo en-us
+05-27 10:04:52.041 10218 22103 22244 I VoiceGenerator: Cache cleared
+05-27 10:04:52.041 10218 22103 22244 I VoiceDataManager: onVoicesDataChange
+05-27 10:04:52.043  1046  1016  1929 D BufferPoolAccessor2.0: bufferpool2 0xb4000070cb66ea68 : 0(0 size) total buffers - 0(0 size) used buffers - 11/15 (recycle/alloc) - 4/14 (fetch/transfer)
+05-27 10:04:52.043  1046  1016  1929 D BufferPoolAccessor2.0: bufferpool2 0xb4000070cb669288 : 0(0 size) total buffers - 0(0 size) used buffers - 11/15 (recycle/alloc) - 4/14 (fetch/transfer)
+05-27 10:04:52.044  1046  1016  1929 D BufferPoolAccessor2.0: bufferpool2 0xb4000070cb66a068 : 0(0 size) total buffers - 0(0 size) used buffers - 19/25 (recycle/alloc) - 6/24 (fetch/transfer)
+05-27 10:04:52.044  1046  1016  1929 D BufferPoolAccessor2.0: bufferpool2 0xb4000070cb66a508 : 0(0 size) total buffers - 0(0 size) used buffers - 3/5 (recycle/alloc) - 2/4 (fetch/transfer)
+05-27 10:04:52.044  1046  1016  1929 D BufferPoolAccessor2.0: bufferpool2 0xb4000070cb66b098 : 0(0 size) total buffers - 0(0 size) used buffers - 16/19 (recycle/alloc) - 3/18 (fetch/transfer)
+05-27 10:04:52.044  1046  1016  1929 D BufferPoolAccessor2.0: evictor expired: 5, evicted: 5
+05-27 10:04:52.044 10162 20494 22228 E ctxmgr  : [FencePendingIntentCache]Expected to find a PendingIntent for pendingIntentKey=2a80757c-48bd-4aac-8002-22656179e80d [CONTEXT service_id=47 ]
+05-27 10:04:52.045  1000 19610 19610 I sysui_multi_action: [757,1501,758,1,793,246,794,0,795,246,796,17303299,797,com.android.wifi,806,android,857,NETWORK_AVAILABLE,858,2,947,0,1500,0,1688,1]
+05-27 10:04:52.045  1000 19610 19610 I sysui_multi_action: [757,804,799,note_interruptive,801,0,802,1]
+05-27 10:04:52.047 10162 20494 20494 W ChimeraUtils: Module com.google.android.gms.nearby missing resource null(0)
+05-27 10:04:52.047  1000 19610 19610 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+05-27 10:04:52.051  1000 19610 21138 I am_uid_active: 10120
+05-27 10:04:52.053 10162 21204 21568 I LocationHistory: (REDACTED) [IntentOperation] Handling action %s
+05-27 10:04:52.053 10162 20494 22228 W ctxmgr  : [FencePendingIntentCache]Sending CONTEXT_MANAGER_RESTARTED broadcast to com.google.android.apps.wellbeing [CONTEXT service_id=47 ]
+05-27 10:04:52.053 10162 20494 20494 W ChimeraUtils: Module com.google.android.gms.nearby missing resource null(0)
+05-27 10:04:52.059  1000 19610 19652 D GrammaticalInflection: The flag must be enabled to allow calling the API.
+05-27 10:04:52.059 10162 21851 22250 W chromium: [0527/100452.059736:WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+05-27 10:04:52.060 10150 20946 21564 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+05-27 10:04:52.060 10150 20946 21564 I AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+05-27 10:04:52.060  1000 19610 19652 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10183; state: DISABLED
+05-27 10:04:52.060  1000 19610 19652 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 10183; state: DISABLED
+05-27 10:04:52.060  1000 19610 19652 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 10183; state: DISABLED
+05-27 10:04:52.060 10150 20946 21314 I AiAiPeople: Pecan Pipeline (re)Initialized with 4 Labelers Loaded.
+05-27 10:04:52.060  1000 19610 19652 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10183; state: ENABLED
+05-27 10:04:52.062 10245 19850 19850 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+05-27 10:04:52.063 10162 21204 21568 I LocationHistory: [IntentOperation] Device settings changed to ENABLED. Scheduling periodic tasks. [CONTEXT service_id=314 ]
+05-27 10:04:52.063  1000 19610 19653 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10183; state: ENABLED
+05-27 10:04:52.063 10250 20666 22025 I EuiccSupportPixel: DCK Prop: 2
+05-27 10:04:52.064 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.065 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.065 10250 20666 22025 I EuiccSupportPixel: Updating SE state to: SE_STATE_READY
+05-27 10:04:52.065 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.065 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.066 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.067 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.067 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.067 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.067 10245 19850 19898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+05-27 10:04:52.068 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.068 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.068 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.069 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.069 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.069 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.070 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.071 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.071 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.071 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.071 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.071 10245 19850 19898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+05-27 10:04:52.072 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.072 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.072  root 19451 19451 D Zygote  : Forked child process 22265
+05-27 10:04:52.072 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.072 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.073 10245 19850 19859 E ndroid.systemui: failed to connect to jdwp control socket: Permission denied
+05-27 10:04:52.073  1000 19610 19653 I am_proc_start: [0,22265,10183,com.google.android.apps.messaging,broadcast,{com.google.android.apps.messaging/com.google.android.apps.messaging.rcsprovisioning.RcsProvisioningBroadcastReceiver}]
+05-27 10:04:52.073  1000 19610 19653 I ActivityManager: Start proc 22265:com.google.android.apps.messaging/u0a183 for broadcast {com.google.android.apps.messaging/com.google.android.apps.messaging.rcsprovisioning.RcsProvisioningBroadcastReceiver}
+05-27 10:04:52.073 10162 21204 21568 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+05-27 10:04:52.074 10089 22168 22255 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10089; state: ENABLED
+05-27 10:04:52.074 10089 22168 22255 D CompatibilityChangeReporter: Compat change id reported: 253665015; UID 10089; state: ENABLED
+05-27 10:04:52.074 10089 22168 22255 D CompatibilityChangeReporter: Compat change id reported: 311402873; UID 10089; state: DISABLED
+05-27 10:04:52.074 10089 22168 22255 D CompatibilityChangeReporter: Compat change id reported: 323349338; UID 10089; state: DISABLED
+05-27 10:04:52.075  1000 19610 20217 D CompatibilityChangeReporter: Compat change id reported: 253665015; UID 10089; state: ENABLED
+05-27 10:04:52.076  1000 19610 20217 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10089; state: ENABLED
+05-27 10:04:52.076  1000 19610 20217 D CompatibilityChangeReporter: Compat change id reported: 311402873; UID 10089; state: DISABLED
+05-27 10:04:52.076  1000 19610 20217 D CompatibilityChangeReporter: Compat change id reported: 323349338; UID 10089; state: DISABLED
+05-27 10:04:52.079 10165 21178 21531 I A       : getLocaleToModelSpecsMap
+05-27 10:04:52.079 10165 21178 21531 I A       : Proto config empty. Exit merge.
+05-27 10:04:52.079 10165 21178 21531 I A       : (REDACTED) hasHotwordEverywhere-%b
+05-27 10:04:52.079 10165 21178 21531 I A       : getLocaleToModelSpecsMap
+05-27 10:04:52.079 10165 21178 21531 I A       : Proto config empty. Exit merge.
+05-27 10:04:52.080 10183 22265 22265 I .apps.messaging: Using CollectorTypeCMC GC.
+05-27 10:04:52.080 10165 21178 21809 E MicroModelsUtil: (REDACTED) Hotword file group is null with group name: %s, locale: %s
+05-27 10:04:52.083 10183 22265 22272 E .apps.messaging: failed to connect to jdwp control socket: Permission denied
+05-27 10:04:52.086 10120 22151 22151 I Traceur : Received BOOT_COMPLETE
+05-27 10:04:52.086 10162 20494 20590 W GetConfigSnapshotOp: Succeeded but not registered: com.google.android.libraries.performance.primes#com.google.android.tts [CONTEXT service_id=51 ]
+05-27 10:04:52.088 10162 20494 21762 W GetConfigSnapshotOp: Succeeded but not registered: com.google.android.tts#com.google.android.tts [CONTEXT service_id=51 ]
+05-27 10:04:52.088  1000 19610 21404 I am_proc_bound: [0,22265,com.google.android.apps.messaging]
+05-27 10:04:52.088 10165 21178 21531 I HotwordService: (REDACTED) Model ID: %s
+05-27 10:04:52.088 10165 21178 21531 I HotwordService: (REDACTED) hotwordModelLocation is null %b, locale is %s, re-mapped Chinese locale %s
+05-27 10:04:52.088 10165 21178 21531 I HotwordService: (REDACTED) isOpaEligibleAndUserEnabled: %b
+05-27 10:04:52.088 10165 21178 21531 I A       : getLocaleToModelSpecsMap
+05-27 10:04:52.088 10165 21178 21531 I A       : Proto config empty. Exit merge.
+05-27 10:04:52.089 10165 21178 21531 I A       : getLocaleToModelSpecsMap
+05-27 10:04:52.089 10165 21178 21531 I A       : Proto config empty. Exit merge.
+05-27 10:04:52.089  1000 19610 21404 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10183; state: DISABLED
+05-27 10:04:52.090  1000 19610 21404 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 10183; state: DISABLED
+05-27 10:04:52.097  root 19448 22284 I resolv  : GetAddrInfoHandler::run: {0 786432 0 983040 10162 0}
+05-27 10:04:52.099 10165 21178 21531 I A       : getLocaleToModelSpecsMap
+05-27 10:04:52.099 10165 21178 21531 I A       : Proto config empty. Exit merge.
+05-27 10:04:52.099 10165 20981 21370 E GsaVoiceInteractionSrv: (REDACTED) modelLocation is null: %b isAlwaysOnEnabled is false: %b isFromAnyScreenEnabled is false: %b
+05-27 10:04:52.099 10165 20981 21370 I BistoHotwordHelper: (REDACTED) getHotwordActive::active query: %s, watch: %s, devices connected: %s
+05-27 10:04:52.099 10165 20981 21370 I GsaVoiceInteractionSrv: #checkDspStatus
+05-27 10:04:52.099 10165 20981 21370 I BistoHotwordHelper: (REDACTED) setting speaker id present: %b
+05-27 10:04:52.099 10165 20981 21370 I BistoHotwordHelper: (REDACTED) setting speaker ID model presence: %b
+05-27 10:04:52.099 10165 20981 21370 I BistoHotwordHelper: (REDACTED) setting hotword model of size: %d bytes
+05-27 10:04:52.100 10165 20981 21370 I BistoHotwordHelper: (REDACTED) setting modeltype: %s
+05-27 10:04:52.100 10165 20981 21370 I BistoHotwordHelper: (REDACTED) setHotwordVoiceLocale: prev: %s, new: %s
+05-27 10:04:52.100 10165 20981 21370 I BistoHotwordHelper: (REDACTED) setting VM enrollment allowed: %b
+05-27 10:04:52.100 10165 20981 21370 I BistoHotwordHelper: (REDACTED) setSodaUsed: prev: %b, new: %b
+05-27 10:04:52.100 10183 22265 22265 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10183; state: ENABLED
+05-27 10:04:52.101 10183 22265 22265 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10183; state: ENABLED
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.107 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10162 20494 20494 D CompatibilityChangeReporter: Compat change id reported: 263076149; UID 10162; state: ENABLED
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108  root 19448 22286 I resolv  : GetAddrInfoHandler::run: {0 786432 0 983040 10162 0}
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.108 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.109 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.109 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.109 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.109 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.109 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.109 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.109 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier
+05-27 10:04:52.109 10218 22103 22225 W LegacyVoicePolicyManage: The requested voice is not available for this app identifier

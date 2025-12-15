@@ -1,0 +1,40 @@
+diff -Nru bp-pixel/memory_group_manager.c mali_pixel/memory_group_manager.c
+--- bp-pixel/memory_group_manager.c	2025-07-19 15:40:38.486862509 +0800
++++ mali_pixel/memory_group_manager.c	2025-09-29 11:35:55.298340137 +0800
+@@ -647,7 +647,7 @@
+ {
+ 	struct mgm_groups *const data = mgm_dev->data;
+ 	struct page *p;
+-
++	int i = 0;
+ 	dev_dbg(data->dev,
+ 		"%s(mgm_dev=%p, group_id=%u gfp_mask=0x%x order=%u\n",
+ 		__func__, (void *)mgm_dev, group_id, gfp_mask, order);
+@@ -688,6 +688,9 @@
+ 
+ 	if (p) {
+ 		update_size(mgm_dev, group_id, order, true);
++		for(i = 0; i < (1 << order); i++){
++			__SetPageGpu(p + i);
++		}
+ 	} else {
+ 		struct mgm_groups *data = mgm_dev->data;
+ 		dev_err(data->dev, "alloc_pages failed\n");
+@@ -701,13 +704,16 @@
+ 	struct page *page, unsigned int order)
+ {
+ 	struct mgm_groups *const data = mgm_dev->data;
+-
++	int i = 0;
+ 	dev_dbg(data->dev, "%s(mgm_dev=%p, group_id=%u page=%p order=%u\n",
+ 		__func__, (void *)mgm_dev, group_id, (void *)page, order);
+ 
+ 	if (INVALID_GROUP_ID(group_id))
+ 		return;
+ 
++	for(i = 0; i < (1 << order); i++){
++		__ClearPageGpu(page + i);
++	}
+ 	__free_pages(page, order);
+ 
+

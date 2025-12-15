@@ -1,0 +1,11 @@
+09-29 17:28:56 I/TestInvocation: Cleaning up builds
+09-29 17:28:56 I/CommandScheduler: Updating command 1 with elapsed time 2020671 ms
+09-29 17:28:56 D/CommandScheduler: TestDeviceState for releasing '27021FDH2000VU(class com.android.tradefed.device.TestDevice)' is 'ONLINE'
+09-29 17:28:56 D/CommandScheduler: Release map of the devices: {com.android.tradefed.device.TestDevice@58b14f92=AVAILABLE}
+09-29 17:28:56 W/NativeDevice: Attempting to stop logcat when not capturing for 27021FDH2000VU
+09-29 17:28:56 D/CommandScheduler: removing exec command for id 1
+09-29 17:28:56 I/CommandScheduler: Finalizing the logger and invocation.
+09-29 17:28:56 D/ActiveTrace: Finalizing trace: /tmp/invocation-trace11476850622676735921.perfetto-trace
+09-29 17:28:56 D/ActiveTrace: /tmp/invocation-trace11476850622676735921.perfetto-trace isn't gzip.
+09-29 17:28:56 D/FileUtil: Creating temp file at /tmp/atest_result_lotus/20250929_165124_wpr0ha0t/log/invocation_10384542172535219876/inv_8557426970620063523 with prefix "invocation-trace_" suffix ".perfetto-trace"
+09-29 17:28:56 I/LogFileSaver: Saved log file /tmp/atest_result_lotus/20250929_165124_wpr0ha0t/log/invocation_10384542172535219876/inv_8557426970620063523/invocation-trace_16588179174557457427.perfetto-trace. [size=6693944, elapsed=8ms]

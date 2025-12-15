@@ -1,0 +1,159 @@
+05-26 12:37:54.120  1000 13165 13205 D GrammaticalInflection: The flag must be enabled to allow calling the API.
+05-26 12:37:54.121  1000 13165 13205 I am_uid_running: 10126
+05-26 12:37:54.121  1000 13165 13205 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10126; state: DISABLED
+05-26 12:37:54.121  1000 13165 13205 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 10126; state: DISABLED
+05-26 12:37:54.121  1000 13165 13205 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 10126; state: DISABLED
+05-26 12:37:54.122  1000 13165 13205 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10126; state: ENABLED
+05-26 12:37:54.124  root 13008 13008 D Zygote  : Forked child process 15597
+05-26 12:37:54.125 10218 15537 15537 I fia     : SslGuard completed installation.
+05-26 12:37:54.126 10218 15537 15537 I NativeLibraryLoader: Beginning load of tts_android...
+05-26 12:37:54.130 10243 14614 14951 D WifiThermal: Triggering reevaluation of current wifi thermal mitigation
+05-26 12:37:54.130 10243 14614 14951 D WifiThermal: Action is the same as current action. No GRil communication needed
+05-26 12:37:54.130 10243 14614 14951 D WifiThermal: Wifi mitigation change action sent to Wifi due to thermal status change : 0 completionTime (s): 30 : action set to: 0
+05-26 12:37:54.130 10089 15597 15597 I d.process.media: Using CollectorTypeCMC GC.
+05-26 12:37:54.131 10150 14486 15009 I ModelReloader: Cancelled all jobs.
+05-26 12:37:54.131  wifi   863   917 I WifiHAL : found interface wlan0
+05-26 12:37:54.131  wifi   863   917 D WifiHAL : try to get resp; mitigation=0, delay=30000
+05-26 12:37:54.136  1000 13165 13206 I am_proc_start: [0,15597,10089,android.process.media,content provider,{com.android.providers.downloads/com.android.providers.downloads.DownloadProvider}]
+05-26 12:37:54.136  1000 13165 13206 I ActivityManager: Start proc 15597:android.process.media/u0a89 for content provider {com.android.providers.downloads/com.android.providers.downloads.DownloadProvider}
+05-26 12:37:54.137 10234 15384 15384 D VzwActivationReceiver: Action: android.intent.action.SIM_STATE_CHANGED, subId : -1
+05-26 12:37:54.137  1000 13165 13206 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10126; state: ENABLED
+05-26 12:37:54.138  1000 13165 14919 I am_uid_active: 10218
+05-26 12:37:54.141 10218 15537 15598 I NativeLibraryLoader: tts_android (null) was loaded normally!
+05-26 12:37:54.143 10150 14486 15009 I AiAiStorageStats: Register storage stats worker:
+05-26 12:37:54.143 10150 14486 15009 I AiAiStorageStats: Enable: false
+05-26 12:37:54.143 10150 14486 15009 I AiAiStorageStats: Repeat every: 1440 minutes
+05-26 12:37:54.146  root 13008 13008 D Zygote  : Forked child process 15604
+05-26 12:37:54.147 10165 14514 14514 D CompatibilityChangeReporter: Compat change id reported: 263076149; UID 10165; state: DISABLED
+05-26 12:37:54.148 10165 14514 14514 D CompatibilityChangeReporter: Compat change id reported: 269165460; UID 10165; state: DISABLED
+05-26 12:37:54.149  1000 13165 13204 W UsageStatsService: Unexpected activity event reported! (com.android.settings/com.android.settings.FallbackHome event : 23 instanceId : 217144757)
+05-26 12:37:54.150  1000 13165 14935 D CompatibilityChangeReporter: Compat change id reported: 161145287; UID 10218; state: ENABLED
+05-26 12:37:54.151 10218 15537 15537 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 10218; state: ENABLED
+05-26 12:37:54.154  1080   812   852 D CHRE    : @ 2378.151: Nanoapp list request from client ID 1
+05-26 12:37:54.158   nfc 14567 15593 I CCodec  : setting up 'default' as default (vendor) store
+05-26 12:37:54.160   nfc 14567 15593 I CCodec  : Created component [c2.android.vorbis.decoder]
+05-26 12:37:54.161 10126 15604 15604 I id.partnersetup: Using CollectorTypeCMC GC.
+05-26 12:37:54.162 radio   997  1128 D RILC    : RequestComplete, RIL_SOCKET_1
+05-26 12:37:54.162 radio   997  1128 E RILC    : Calling responseFunction() for token 165
+05-26 12:37:54.162 radio   997  1128 D RILC-HIDL: HidlHalSimResponse::getAllowedCarriersResponse_1_4: serial 165
+05-26 12:37:54.162 radio   997  1128 D RILC-AIDL_SERVICE: RadioSimResponseHook::getAllowedCarriersResponse_1_4 mSimCb=0xb40000780fc0c028
+05-26 12:37:54.163 10126 15604 15604 E id.partnersetup: Not starting debugger since process cannot load the jdwp agent.
+05-26 12:37:54.164 radio 13693 14247 D RILJ    : [0165]< GET_ALLOWED_CARRIERS CarrierRestrictionRules(allowed:[], excluded:[], default:1, MultiSim policy:0  mIsCarrierLockInfoSupported = false) [PHONE0]
+05-26 12:37:54.166 10089 15597 15597 E d.process.media: Not starting debugger since process cannot load the jdwp agent.
+05-26 12:37:54.167 10165 14689 14970 W A       : (REDACTED) Exception while fetching versionCode for package[%s].
+05-26 12:37:54.167 10165 14689 14970 W A       : android.content.pm.PackageManager$NameNotFoundException: com.google.android.apps.tv.dreamx
+05-26 12:37:54.167 10165 14689 14970 W A       : 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:267)
+05-26 12:37:54.167 10165 14689 14970 W A       : 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:227)
+05-26 12:37:54.167 10165 14689 14970 W A       : 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:221)
+05-26 12:37:54.167 10165 14689 14970 W A       : 	at com.google.android.apps.gsa.staticplugins.ab.i.e(PG:353)
+05-26 12:37:54.167 10165 14689 14970 W A       : 	at com.google.android.apps.gsa.staticplugins.ab.i.a(PG:42)
+05-26 12:37:54.167 10165 14689 14970 W A       : 	at com.google.android.apps.gsa.staticplugins.ab.r.a(PG:1)
+05-26 12:37:54.167 10165 14689 14970 W A       : 	at com.google.android.libraries.gsa.k.a.f.a(PG:2)
+05-26 12:37:54.167 10165 14689 14970 W A       : 	at com.google.common.util.concurrent.ea.a(PG:1)
+05-26 12:37:54.167 10165 14689 14970 W A       : 	at com.google.common.util.concurrent.cx.run(PG:4)
+05-26 12:37:54.167 10165 14689 14970 W A       : 	at com.google.common.util.concurrent.ec.run(PG:1)
+05-26 12:37:54.167 10165 14689 14970 W A       : 	at com.google.android.libraries.i.x.run(PG:1)
+05-26 12:37:54.167 10165 14689 14970 W A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+05-26 12:37:54.167 10165 14689 14970 W A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+05-26 12:37:54.167 10165 14689 14970 W A       : 	at com.google.android.libraries.i.g.run(PG:2)
+05-26 12:37:54.167 10165 14689 14970 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+05-26 12:37:54.167 10165 14689 14970 W A       : 	at com.google.android.libraries.i.ag.run(PG:5)
+05-26 12:37:54.167 10165 14689 14970 W A       : (REDACTED) Failed to fetch versionCode for package[%s].
+05-26 12:37:54.168 10183 14532 14869 I BugleRcsEngine: [51] : do not delay first event
+05-26 12:37:54.169 10183 14532 14869 W BugleRcsEngine: [51] : (Sim): process intent: android.intent.action.SIM_STATE_CHANGED [CONTEXT log_prefix="(Sim)" ]
+05-26 12:37:54.170  1000 13165 13206 I am_proc_start: [0,15604,10126,com.google.android.partnersetup,broadcast,{com.google.android.partnersetup/com.google.android.partnersetup.PhoneStateReceiver}]
+05-26 12:37:54.170  1000 13165 13206 I ActivityManager: Start proc 15604:com.google.android.partnersetup/u0a126 for broadcast {com.google.android.partnersetup/com.google.android.partnersetup.PhoneStateReceiver}
+05-26 12:37:54.171 10162 14018 15103 W ProtoStoreBasedCache: cache is empty [CONTEXT service_id=257 ]
+05-26 12:37:54.171  1000 13165 13206 W ActivityManager: Slow operation: 51ms so far, now at startProcess: done updating pids map
+05-26 12:37:54.172 10183 14532 14869 D CompatibilityChangeReporter: Compat change id reported: 247079863; UID 10183; state: ENABLED
+05-26 12:37:54.173  1000 13165 14919 I SoundTriggerMiddlewareLogging: LIST_MODULE [client= "com.google.android.googlequicksearchbox"] () -> [ {Id: 0, Implementor: Google Pixel team, Version: 501548085}, {Id: 1, Implementor: android, Version: 1} ]
+05-26 12:37:54.173  1000 13165 14919 I SoundTriggerMiddlewareLogging: ATTACH [client= "com.google.android.googlequicksearchbox1"] (0, android.hardware.soundtrigger.SoundTriggerModule$EventHandlerDelegate@e056f4b, false) -> com.android.server.soundtrigger_middleware.SoundTriggerModule$Session@3796c5
+05-26 12:37:54.174  wifi   978   978 I wificond: Regulatory domain changed to country: CN on wiphy_index: 0
+05-26 12:37:54.174  wifi 13528 13528 I wpa_supplicant: wlan0: CTRL-EVENT-REGDOM-CHANGE init=USER type=COUNTRY alpha2=CN
+05-26 12:37:54.174  wifi   978   978 I wificond: UpdateBandInfo
+05-26 12:37:54.175  wifi   978   978 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+05-26 12:37:54.176  1000 13165 14923 I SoundTriggerMiddlewareLogging: LIST_MODULE [client= "com.google.android.googlequicksearchbox"] () -> [ {Id: 0, Implementor: Google Pixel team, Version: 501548085}, {Id: 1, Implementor: android, Version: 1} ]
+05-26 12:37:54.177  1000 13165 13313 D WifiNative: onSetCountryCodeSucceeded: CN
+05-26 12:37:54.177  1000 13165 13313 I WifiCountryCode: Receive onSetCountryCodeSucceeded CN
+05-26 12:37:54.177  wifi 13528 13528 I wpa_supplicant: wlan0: CTRL-EVENT-REGDOM-CHANGE init=DRIVER type=COUNTRY alpha2=CN
+05-26 12:37:54.177  1000 13165 13313 I WifiNl80211Manager: Receive country code change to CN
+05-26 12:37:54.177  1000 13165 13313 D WifiScanRequestProxy: Sending scan available broadcast: true
+05-26 12:37:54.178  wifi   978   978 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+05-26 12:37:54.178 10183 14532 15097 I BugleRcsEngine: [58] : (Sim): Processing an intent [CONTEXT log_prefix="(Sim)" ]
+05-26 12:37:54.179  wifi   978   978 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+05-26 12:37:54.179  wifi   978   978 I wificond: 2.4Ghz frequencies: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467 2472
+05-26 12:37:54.179  wifi   978   978 I wificond: 5Ghz non-DFS frequencies: 5745 5765 5785 5805
+05-26 12:37:54.179  wifi   978   978 I wificond: 5Ghz DFS frequencies: 5180 5200 5220 5240 5260 5280 5300 5320 5500 5520 5540 5560 5580 5600 5620 5640 5660 5680 5700 5720 5825
+05-26 12:37:54.179  wifi   978   978 I wificond: 6Ghz frequencies:
+05-26 12:37:54.179  wifi   978   978 I wificond: 60Ghz frequencies:
+05-26 12:37:54.179  wifi   978   978 I wificond: Receive notifyCountryCodeChanged
+05-26 12:37:54.179  wifi   978   978 I wificond: UpdateBandInfo
+05-26 12:37:54.179 10183 14532 15097 I BugleRcsEngine: [58] : (Sim): Ignoring duplicate SIM state: ABSENT [CONTEXT log_prefix="(Sim)" ]
+05-26 12:37:54.179  wifi   978   978 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+05-26 12:37:54.180  wifi   978   978 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+05-26 12:37:54.180 10218 15537 15537 I GoogleTtsServicePeer: Creating Google TTS service, version googletts.google-speech-apk_20230822.01_p0.559258607
+05-26 12:37:54.180  wifi   978   978 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+05-26 12:37:54.180  wifi   978   978 I wificond: 2.4Ghz frequencies: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467 2472
+05-26 12:37:54.180  wifi   978   978 I wificond: 5Ghz non-DFS frequencies: 5745 5765 5785 5805
+05-26 12:37:54.180  wifi   978   978 I wificond: 5Ghz DFS frequencies: 5180 5200 5220 5240 5260 5280 5300 5320 5500 5520 5540 5560 5580 5600 5620 5640 5660 5680 5700 5720 5825
+05-26 12:37:54.180  wifi   978   978 I wificond: 6Ghz frequencies:
+05-26 12:37:54.180  wifi   978   978 I wificond: 60Ghz frequencies:
+05-26 12:37:54.180  1000 13165 13313 I WifiScanRequestProxy: Scanning is enabled
+05-26 12:37:54.180  1000 13165 13313 I WifiScanRequestProxy: Scanning for hidden networks is enabled
+05-26 12:37:54.180  wifi   863   917 I WifiHAL : Creating message to get link statistics; iface = 47
+05-26 12:37:54.183 10150 14486 15009 I AiAiSyshealth: UptimeLoggerInitializer is disabled via flag.
+05-26 12:37:54.184 10150 14486 15009 I AiAiLocation: Initializing Android location tracker
+05-26 12:37:54.185 10165 14514 14514 I AlwaysOnHotwordDetector: handle message 1
+05-26 12:37:54.185 10165 14514 14514 I GsaVoiceInteractionSrv: (REDACTED) onAvailabilityChanged %d
+05-26 12:37:54.186  1000 13165 13317 I WifiScanningService: Received a request to enable scanning, UID = 1000
+05-26 12:37:54.186  1000 13165 13317 I WifiScanningService: scanner impls already exists
+05-26 12:37:54.186  1000 13165 13317 E WifiScanningService: wifi driver loaded received while already loaded
+05-26 12:37:54.187 10165 14689 15366 E MicroModelsUtil: (REDACTED) Hotword file group is null with group name: %s, locale: %s
+05-26 12:37:54.191 10165 14689 14970 W A       : (REDACTED) Exception while fetching versionCode for package[%s].
+05-26 12:37:54.191 10165 14689 14970 W A       : android.content.pm.PackageManager$NameNotFoundException: com.google.android.apps.tv.launcherx
+05-26 12:37:54.191 10165 14689 14970 W A       : 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:267)
+05-26 12:37:54.191 10165 14689 14970 W A       : 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:227)
+05-26 12:37:54.191 10165 14689 14970 W A       : 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:221)
+05-26 12:37:54.191 10165 14689 14970 W A       : 	at com.google.android.apps.gsa.staticplugins.ab.i.e(PG:353)
+05-26 12:37:54.191 10165 14689 14970 W A       : 	at com.google.android.apps.gsa.staticplugins.ab.i.a(PG:42)
+05-26 12:37:54.191 10165 14689 14970 W A       : 	at com.google.android.apps.gsa.staticplugins.ab.r.a(PG:1)
+05-26 12:37:54.191 10165 14689 14970 W A       : 	at com.google.android.libraries.gsa.k.a.f.a(PG:2)
+05-26 12:37:54.191 10165 14689 14970 W A       : 	at com.google.common.util.concurrent.ea.a(PG:1)
+05-26 12:37:54.191 10165 14689 14970 W A       : 	at com.google.common.util.concurrent.cx.run(PG:4)
+05-26 12:37:54.191 10165 14689 14970 W A       : 	at com.google.common.util.concurrent.ec.run(PG:1)
+05-26 12:37:54.191 10165 14689 14970 W A       : 	at com.google.android.libraries.i.x.run(PG:1)
+05-26 12:37:54.191 10165 14689 14970 W A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+05-26 12:37:54.191 10165 14689 14970 W A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+05-26 12:37:54.191 10165 14689 14970 W A       : 	at com.google.android.libraries.i.g.run(PG:2)
+05-26 12:37:54.191 10165 14689 14970 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+05-26 12:37:54.191 10165 14689 14970 W A       : 	at com.google.android.libraries.i.ag.run(PG:5)
+05-26 12:37:54.191 10165 14689 14970 W A       : (REDACTED) Failed to fetch versionCode for package[%s].
+05-26 12:37:54.192 10150 14486 15504 I AiAiCaptions: getResource(): Could not find pack: 'sound' in superpack: 'captions_i18n_v0_mandatory', trying legacy Superpack.
+05-26 12:37:54.192  1000 13165 13733 D WifiNl80211Manager: OnRegDomainChanged CN
+05-26 12:37:54.192  1000 13165 13733 D WifiNative: onCountryCodeChanged: CN
+05-26 12:37:54.192  1000 13165 13733 I WifiCountryCode: Receive onDriverCountryCodeChanged CN
+05-26 12:37:54.192 10162 14686 14686 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+05-26 12:37:54.192 10165 14689 15144 W MicroModelsUtil: Returning null hotword model because MDD did not contain a valid URI. This can indicate that the model download did not finish or that it was not downloaded at all.
+05-26 12:37:54.194 10165 14689 15198 W MicroDataManager: (REDACTED) Locale %s unrecognized. hotword detection will likely fail.
+05-26 12:37:54.194 10165 14689 15198 W MicroDataManager: (REDACTED) MicroDataManager using no hotword model for locale: %s, type: %s!
+05-26 12:37:54.194 10165 14689 15198 I MicroDataManager: (REDACTED) MicroDataManager InitializationTask. googleHotwordData is null: true, hotwordModel is null: %b , sourceLocationOfCurrentHotwordModel %s
+05-26 12:37:54.194 10243 14614 14951 D WifiThermal: Mitigation Action Applied:
+05-26 12:37:54.194 10243 14614 14951 D WifiThermal:  Wifi status: 0
+05-26 12:37:54.196 10218 15537 15537 I VoiceDataManager: Explicitly adding voicepack to downloads: en-us-x-multi
+05-26 12:37:54.196 10218 15537 15537 I VoiceDataDownloader: voicesToFetch en-us
+05-26 12:37:54.196 10218 15537 15537 I VoiceDataDownloader: fetchVoiceInternal en-us
+05-26 12:37:54.197 10218 15537 15637 I VoiceDataDownloader: Not already initialized. Initializing Superpacks.
+05-26 12:37:54.197  1000 13165 13661 D GrammaticalInflection: The flag must be enabled to allow calling the API.
+05-26 12:37:54.197 10165 14689 15164 I A       : getLocaleToModelSpecsMap
+05-26 12:37:54.197 10165 14689 15164 I A       : Proto config empty. Exit merge.
+05-26 12:37:54.197  1000 13165 13661 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10162; state: DISABLED
+05-26 12:37:54.197  1000 13165 13661 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 10162; state: DISABLED
+05-26 12:37:54.197  1000 13165 13661 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 10162; state: DISABLED
+05-26 12:37:54.197  1000 13165 13661 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10162; state: ENABLED
+05-26 12:37:54.198 10165 14689 15164 I MicroDetectionState: (REDACTED) #takeChangeMicroDetectorMode [mIsBargeInEnabled: %b, mCurrentDetectionMode: %s]
+05-26 12:37:54.198  1000 13165 13206 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10162; state: ENABLED
+05-26 12:37:54.198 10165 14689 15164 I MicroDetectionState: (REDACTED) Should stop hotword detection immediately - %b
+05-26 12:37:54.198 10218 15537 15637 I VoiceDataDownloader: Superpack object built.
+05-26 12:37:54.198 10218 15537 15637 I VoiceDataDownloader: Superpack slicing strategy registered
+05-26 12:37:54.198 10234 15384 15384 D VzwEmergencyNotificationReceiver: action: android.intent.action.SIM_STATE_CHANGED
+05-26 12:37:54.199 10218 15537 15637 I VoiceDataDownloader: Superpack quota set for all voices.

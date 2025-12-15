@@ -1,0 +1,13 @@
+09-28 16:17:26 I/TestInvocation: Cleaning up builds
+09-28 16:17:26 I/CommandScheduler: Updating command 1 with elapsed time 3235581 ms
+09-28 16:17:26 E/CommandScheduler: Stray thread detected for command 1, [template/atest_device_test_base, --template:map, test=atest, --template:map, log_saver=template/log/atest_log_saver, --atest-log-file-path=/tmp/atest_result_lotus/20250928_152314_c_gof5a3/log, --no-enable-granular-attempts, --include-filter, vts_ltp_test_arm_64, --include-filter, vts_ltp_test_arm_64_hwasan, --include-filter, vts_ltp_test_arm_64_lowmem, --include-filter, vts_ltp_test_arm_64_lowmem_hwasan, --skip-loading-config-jar, --subprocess-report-port, 45377, --log-level-display, VERBOSE, --log-level, VERBOSE, --no-early-device-release, --all-abi, --test-arg, com.android.tradefed.testtype.python.PythonBinaryHostTest:python-options:-vv]. 2 threads instead of 1
+09-28 16:17:26 E/CommandScheduler: List of remaining threads: [Thread[#57,Invocation-23231FDF6005N5,5,Invocation-23231FDF6005N5], Thread[#149,grpc-default-worker-ELG-3-1,5,Invocation-23231FDF6005N5]]
+09-28 16:17:26 D/CommandScheduler: TestDeviceState for releasing '23231FDF6005N5(class com.android.tradefed.device.TestDevice)' is 'ONLINE'
+09-28 16:17:26 D/CommandScheduler: Release map of the devices: {com.android.tradefed.device.TestDevice@7d2a4e57=AVAILABLE}
+09-28 16:17:26 W/NativeDevice: Attempting to stop logcat when not capturing for 23231FDF6005N5
+09-28 16:17:26 D/CommandScheduler: removing exec command for id 1
+09-28 16:17:26 I/CommandScheduler: Finalizing the logger and invocation.
+09-28 16:17:26 D/ActiveTrace: Finalizing trace: /tmp/invocation-trace1510964816140876605.perfetto-trace
+09-28 16:17:26 D/ActiveTrace: /tmp/invocation-trace1510964816140876605.perfetto-trace isn't gzip.
+09-28 16:17:26 D/FileUtil: Creating temp file at /tmp/atest_result_lotus/20250928_152314_c_gof5a3/log/invocation_18147578540969408010/inv_3988504354654085611 with prefix "invocation-trace_" suffix ".perfetto-trace"
+09-28 16:17:26 I/LogFileSaver: Saved log file /tmp/atest_result_lotus/20250928_152314_c_gof5a3/log/invocation_18147578540969408010/inv_3988504354654085611/invocation-trace_13983551655359967709.perfetto-trace. [size=3207135, elapsed=8ms]

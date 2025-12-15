@@ -1,0 +1,250 @@
+11-11 14:01:30.846  1000 31981 32140 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=101, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10173 RequestorUid: 10173 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]
+11-11 14:01:30.846  1000 31981 32140 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=101, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10173 RequestorUid: 10173 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]
+11-11 14:01:30.848 10153  1094  1663 I SP.AiAi : Scheduling: download registered, 0 started, 0 paused, 1 scheduled, 6 pending: manifests:captions_i18n_v0_background-20220505 * {W:b:u:l, bg}, manifests:kg_collections_table-21051103 {W:C:I:l, bg}, manifests:text-classifier-annotator-272525175 {W:C:I:l, bg}, manifests:text-classifier-actions-1140547708 {W:C:I:l, bg}, manifests:text-classifier-langid-1941001461 {W:C:I:l, bg}, manifests:spelling_correction-22110320 {W:C:I:l, bg}
+11-11 14:01:30.852 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.grubhub.android, user=UserHandle{0}
+11-11 14:01:30.852 10155 32602 32602 W ChimeraUtils: Module com.google.android.gms.nearby missing resource null(0)
+11-11 14:01:30.856 10153  1094  2180 I AiAiCaptions: Live Caption will use SP for model mgt and audio transcription.
+11-11 14:01:30.856 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.ubercab.eats, user=UserHandle{0}
+11-11 14:01:30.857 10173  1129  1664 I TRG.HotwordConfigFlow: (REDACTED) Hotword consumer configuration has changed: %s.
+11-11 14:01:30.857 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.postmates.android, user=UserHandle{0}
+11-11 14:01:30.857 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.ncconsulting.skipthedishes_android, user=UserHandle{0}
+11-11 14:01:30.858 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.doordash.driverapp, user=UserHandle{0}
+11-11 14:01:30.858 10087  2178  2178 D ExternalStorage: After updating volumes, found 1 active roots
+11-11 14:01:30.860 10173  1129  1613 I Ma-fcf-RobinAvailabilityChecker: User not OptedIn. Skipping Eligibility Checks.
+11-11 14:01:30.860 10173  1129  1613 I Ma-fcf-headphone-integration: Robin is not eligible or not opted-in
+11-11 14:01:30.860 10173  1129  1613 I Ma-fcf-headphone-integration: Headphone voice queries disabled: HEADPHONE_VOICE_QUERIES flag not enabled
+11-11 14:01:30.861  root 31822 31822 D Zygote  : Forked child process 2201
+11-11 14:01:30.862  1000 31981 32023 I am_proc_start: [0,2201,10148,com.google.android.GoogleCamera,broadcast,{com.google.android.GoogleCamera/com.google.android.apps.camera.camerafatalerror.BootCompleteReceiver}]
+11-11 14:01:30.862  1000 31981 32023 I ActivityManager: Start proc 2201:com.google.android.GoogleCamera/u0a148 for broadcast {com.google.android.GoogleCamera/com.google.android.apps.camera.camerafatalerror.BootCompleteReceiver}
+11-11 14:01:30.862 10173  1129  1690 I Ma-fcf  : (REDACTED) #FCF: Assistant primary locale : %s
+11-11 14:01:30.862 10173  1129  1690 I Ma-fcf  : (REDACTED) #FCF: Assistant Primary locale check status : %s
+11-11 14:01:30.862 10173  1129  1690 I Ma-fcf  : (REDACTED) FCF System FeatureName to check: %s
+11-11 14:01:30.862 10173  1129  1690 I Ma-fcf  : (REDACTED) FCF: Device model check status : %s
+11-11 14:01:30.862 10173  1129  1690 I Ma-fcf-headphone-integration: (REDACTED) Headphone Integration status: %s
+11-11 14:01:30.869 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.facebook.katana, user=UserHandle{0}
+11-11 14:01:30.869 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.whatsapp, user=UserHandle{0}
+11-11 14:01:30.872 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.instagram.android, user=UserHandle{0}
+11-11 14:01:30.874 10148  2201  2201 I id.GoogleCamera: Using CollectorTypeCMC GC.
+11-11 14:01:30.876 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.facebook.orca, user=UserHandle{0}
+11-11 14:01:30.876 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.yelp.android, user=UserHandle{0}
+11-11 14:01:30.876 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=jp.naver.line.android, user=UserHandle{0}
+11-11 14:01:30.877 10148  2201  2201 E id.GoogleCamera: Not starting debugger since process cannot load the jdwp agent.
+11-11 14:01:30.877 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.snapchat.android, user=UserHandle{0}
+11-11 14:01:30.877 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.microsoft.office.outlook, user=UserHandle{0}
+11-11 14:01:30.878 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.spotify.music, user=UserHandle{0}
+11-11 14:01:30.878 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.twitter.android, user=UserHandle{0}
+11-11 14:01:30.879 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.zhiliaoapp.musically, user=UserHandle{0}
+11-11 14:01:30.879 10087  2178  2178 D ExternalStorage: After updating volumes, found 1 active roots
+11-11 14:01:30.880 10148  2201  2201 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+11-11 14:01:30.880 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.discord, user=UserHandle{0}
+11-11 14:01:30.881 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.valvesoftware.android.steam.community, user=UserHandle{0}
+11-11 14:01:30.882 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=tv.twitch.android.app, user=UserHandle{0}
+11-11 14:01:30.883 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.postmates.android.courier, user=UserHandle{0}
+11-11 14:01:30.884 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.grubhub.driver, user=UserHandle{0}
+11-11 14:01:30.886  1000 31981 32359 I am_proc_bound: [0,2201,com.google.android.GoogleCamera]
+11-11 14:01:30.887 10173  1367  1984 I Ma-Robin-ConvMode-Checker: Locale is null. Expected at the first call.
+11-11 14:01:30.891   nfc  1215  1405 D ForegroundUtils: Foreground UID status:
+11-11 14:01:30.891   nfc  1215  1405 D ForegroundUtils: UID: 10243 is in foreground: false
+11-11 14:01:30.893 10155 32602 32717 W ProtoStoreBasedCache: cache is empty [CONTEXT service_id=257 ]
+11-11 14:01:30.893 10148  2201  2201 D nativeloader: Load libstats_jni.so using APEX ns com_android_os_statsd for caller /apex/com.android.os.statsd/javalib/framework-statsd.jar: ok
+11-11 14:01:30.893 10148  2201  2201 D CompatChangeReporter: Compat change id reported: 171979766; UID 10148; state: ENABLED
+11-11 14:01:30.896  1000 31981 32359 D CompatChangeReporter: Compat change id reported: 170503758; UID 10148; state: ENABLED
+11-11 14:01:30.900 10148  2201  2201 D nativeloader: InitLlndkLibrariesVendor: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-aarch64-android.so:libclang_rt.asan-arm-android.so:libclang_rt.hwasan-aarch64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+11-11 14:01:30.900 10148  2201  2201 D nativeloader: Configuring vendor-clns-7 for unbundled vendor apk /vendor/framework/com.google.android.camera.experimental2021.jar. target_sdk_version=31, uses_libraries=ALL, library_path=/product/priv-app/GoogleCamera/lib/arm64:/product/priv-app/GoogleCamera/GoogleCamera.apk!/lib/arm64-v8a:/vendor/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.GoogleCamera:/vendor/lib64
+11-11 14:01:30.901 10148  2201  2201 D nativeloader: InitVndkspLibrariesVendor: VNDK is deprecated with vendor
+11-11 14:01:30.901 10148  2201  2201 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+11-11 14:01:30.901 10148  2201  2201 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+11-11 14:01:30.903 10148  2201  2201 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-aarch64-android.so:libclang_rt.asan-arm-android.so:libclang_rt.hwasan-aarch64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+11-11 14:01:30.903 10148  2201  2201 D nativeloader: Configuring product-clns-8 for unbundled product apk /product/priv-app/GoogleCamera/GoogleCamera.apk. target_sdk_version=31, uses_libraries=libedgetpu_util.so:libedgetpu_client.google.so:lib_aion_buffer.so:libOpenCL-pixel.so, library_path=/product/priv-app/GoogleCamera/lib/arm64:/product/priv-app/GoogleCamera/GoogleCamera.apk!/lib/arm64-v8a:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.GoogleCamera:/product/lib64:/system/product/lib64
+11-11 14:01:30.903 10148  2201  2201 D nativeloader: InitVndkspLibrariesProduct: VNDK is deprecated with product
+11-11 14:01:30.889 10173  1129  1669 I A       : (REDACTED) AppFlow %s is about to be transmitted
+11-11 14:01:30.905  root 31819  2217 I resolv  : GetAddrInfoHandler::run: {0 262144 0 983040 10143 0}
+11-11 14:01:30.909  1000 31981  1360 D ContextHubService: Added callback, total callbacks 4
+11-11 14:01:30.909 10148  2201  2201 V GraphicsEnvironment: Currently set values for:
+11-11 14:01:30.909 10148  2201  2201 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[com.android.angle, com.linecorp.b612.android, com.campmobile.snow, com.google.android.apps.tachyon]
+11-11 14:01:30.909 10148  2201  2201 V GraphicsEnvironment:   angle_gl_driver_selection_values=[angle, native, native, native]
+11-11 14:01:30.909 10148  2201  2201 V GraphicsEnvironment: com.google.android.GoogleCamera is not listed in per-application setting
+11-11 14:01:30.909 10148  2201  2201 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+11-11 14:01:30.911 10143  1705  2117 I DynamiteModule: Considering local module com.google.android.gms.measurement.dynamite:0 and remote module com.google.android.gms.measurement.dynamite:127
+11-11 14:01:30.911 10143  1705  2117 I DynamiteModule: Selected remote version of com.google.android.gms.measurement.dynamite, version >= 127
+11-11 14:01:30.915 10148  2201  2201 D nativeloader: Load /product/priv-app/GoogleCamera/GoogleCamera.apk!/lib/arm64-v8a/libpairipcore.so using ns product-clns-8 from class loader (caller=/product/priv-app/GoogleCamera/GoogleCamera.apk): ok
+11-11 14:01:30.922 10155 32602 32629 I cr_CronetLibraryLoader: Cronet version: 129.0.6614.4, arch: aarch64
+11-11 14:01:30.929 10143  1705  2141 E FirebaseInstanceId: Failed to get FIS auth token
+11-11 14:01:30.929 10143  1705  2141 E FirebaseInstanceId: java.util.concurrent.ExecutionException: com.google.firebase.installations.FirebaseInstallationsException: Firebase Installations Service is unavailable. Please try again later.
+11-11 14:01:30.929 10143  1705  2141 E FirebaseInstanceId: 	at ampr.ag(PG:32)
+11-11 14:01:30.929 10143  1705  2141 E FirebaseInstanceId: 	at ampr.W(PG:36)
+11-11 14:01:30.929 10143  1705  2141 E FirebaseInstanceId: 	at biqx.s(PG:191)
+11-11 14:01:30.929 10143  1705  2141 E FirebaseInstanceId: 	at aozu.a(PG:154)
+11-11 14:01:30.929 10143  1705  2141 E FirebaseInstanceId: 	at aode.run(PG:28)
+11-11 14:01:30.929 10143  1705  2141 E FirebaseInstanceId: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-11 14:01:30.929 10143  1705  2141 E FirebaseInstanceId: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-11 14:01:30.929 10143  1705  2141 E FirebaseInstanceId: 	at apht.run(PG:7)
+11-11 14:01:30.929 10143  1705  2141 E FirebaseInstanceId: 	at java.lang.Thread.run(Thread.java:1012)
+11-11 14:01:30.929 10143  1705  2141 E FirebaseInstanceId: Caused by: com.google.firebase.installations.FirebaseInstallationsException: Firebase Installations Service is unavailable. Please try again later.
+11-11 14:01:30.929 10143  1705  2141 E FirebaseInstanceId: 	at axqf.b(PG:362)
+11-11 14:01:30.929 10143  1705  2141 E FirebaseInstanceId: 	at axpq.run(PG:235)
+11-11 14:01:30.929 10143  1705  2141 E FirebaseInstanceId: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-11 14:01:30.929 10143  1705  2141 E FirebaseInstanceId: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-11 14:01:30.929 10143  1705  2141 E FirebaseInstanceId: 	... 1 more
+11-11 14:01:30.929 10155 32602  1747 D nativeloader: Load /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCoreVic.apk!/lib/arm64-v8a/libleveldbjni.so using ns product-clns-9 from class loader (caller=/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCoreVic.apk!classes3.dex): ok
+11-11 14:01:30.930 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.ubercab.driver, user=UserHandle{0}
+11-11 14:01:30.932 10173  1129  1630 I Ma-fcf  : (REDACTED) #FCF: Notification Announcement enabled: %s
+11-11 14:01:30.933  1046  1034  2028 D AidlBufferPool: bufferpool2 0xb4000079bf603a18 : 0(0 size) total buffers - 0(0 size) used buffers - 13/15 (recycle/alloc) - 2/14 (fetch/transfer)
+11-11 14:01:30.934  1046  1034  2028 D AidlBufferPool: bufferpool2 0xb4000079bf606cf8 : 0(0 size) total buffers - 0(0 size) used buffers - 22/25 (recycle/alloc) - 3/24 (fetch/transfer)
+11-11 14:01:30.934  1046  1034  2028 D AidlBufferPool: bufferpool2 0xb4000079bf6020a8 : 0(0 size) total buffers - 0(0 size) used buffers - 3/5 (recycle/alloc) - 2/4 (fetch/transfer)
+11-11 14:01:30.934  1046  1034  2028 D AidlBufferPool: bufferpool2 0xb4000079bf606f48 : 0(0 size) total buffers - 0(0 size) used buffers - 11/15 (recycle/alloc) - 4/14 (fetch/transfer)
+11-11 14:01:30.934  1046  1034  2028 D AidlBufferPool: bufferpool2 0xb4000079bf607d28 : 0(0 size) total buffers - 0(0 size) used buffers - 17/19 (recycle/alloc) - 2/18 (fetch/transfer)
+11-11 14:01:30.934  1046  1034  2028 D AidlBufferPool: bufferpool2 0xb4000079bf603578 : 0(0 size) total buffers - 0(0 size) used buffers - 12/14 (recycle/alloc) - 2/13 (fetch/transfer)
+11-11 14:01:30.934  1046  1034  2028 D AidlBufferPoolAcc: evictor expired: 11, evicted: 6
+11-11 14:01:30.934 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.instacart.shopper, user=UserHandle{0}
+11-11 14:01:30.935 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.duckduckgo.mobile.android, user=UserHandle{0}
+11-11 14:01:30.935 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.andrewshu.android.reddit, user=UserHandle{0}
+11-11 14:01:30.938 10173  1129  1641 I QuickPhrases.IS: #QP onConfigurationUpdate for different account, shutting down QPM.
+11-11 14:01:30.938 10173  1129  1641 I QuickPhrases.IS: #QP creating QPM for the given account.
+11-11 14:01:30.939 10173  1367  1602 I A       : NGA Sync: beginOnDataPresent
+11-11 14:01:30.940 10173  1129  1641 I QuickPhrases.Manager: (REDACTED) #QP onConfigurationUpdate called with locale %s, active QuickPhrases%s and keepQuickphrasesRunning %s, updating SODA QP configuration.
+11-11 14:01:30.941 10153  1094  1373 I AiAiEcho: AppPredictionInputConnectorImpl#createPredictionSession
+11-11 14:01:30.943 10155  1419  1735 I GmsModuleFndr: Beginning GMS chimera module scan
+11-11 14:01:30.945 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.facebook.katana, user=UserHandle{0}
+11-11 14:01:30.946 10155  1419  1735 I ModuleSetResolution: Computing pending module set with APKs: [[MlkitBarcodeUi.optional:243934100400], [AdsFdrDynamite.integ:243220703100000], [Cronetdynamite:243934260408], [Dynamiteloader:243934260008], [Dynamitemodulesa:243934260008], [Dynamitemodulesc:243934260008], [Googlecertificates:243934260008], [Mapsdynamite:243934260008], [Measurementdynamite:243934260008], [TfliteDynamiteDynamite.integ:242327804100400], [VisionBarcode.optional:243934100400]]
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature CAMERA_LOW_LIGHT_MANAGEMENT is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature ambient_context is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature antifingerprinting is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature appsearch_dynamite_impl is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature appsearch_impl is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature brella_dynamite is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature callstreaming is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature continuity is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature dck_management is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature easyunlock is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature enterprise_zt_mp_complete is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature fast_pair is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature game_platform is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature games is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature growth_upgradeparty is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature home is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature homegraph is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature tflite_dynamite is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature kids is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature kids_dashboard is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature kids_get_parent_verification_intent is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature kids_resource_filtering is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature kids_screentime_restriction_callback is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature kids_transparency is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature maps_core is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature mdocstore is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature mlkit.docscan.crop is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature mlkit.docscan.enhance is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature mlkit.docscan.shadow is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature mlkit.segmentation.subject is disabled.
+11-11 14:01:30.947 10155  1419  1735 I ModuleSetMgr: Download of container feature permissions_debug is disabled.
+11-11 14:01:30.948 10155  1419  1735 I ModuleSetMgr: Download of container feature play_cloud_search is disabled.
+11-11 14:01:30.948 10155  1419  1735 I ModuleSetMgr: Download of container feature semanticlocation_debug is disabled.
+11-11 14:01:30.948 10155  1419  1735 I ModuleSetMgr: Download of container feature tensorgps_metrics is disabled.
+11-11 14:01:30.948 10155  1419  1735 I ModuleSetMgr: Download of container feature tflite_delegate_edgetpu is disabled.
+11-11 14:01:30.948 10155  1419  1735 I ModuleSetMgr: Download of container feature tflite_delegate_test is disabled.
+11-11 14:01:30.948 10155  1419  1735 I ModuleSetMgr: Download of container feature tflite_gpu_dynamite is disabled.
+11-11 14:01:30.948 10155  1419  1735 I ModuleSetMgr: Download of container feature usonia_iam is disabled.
+11-11 14:01:30.948 10155  1419  1735 I ModuleSetMgr: Download of container feature vision.face is disabled.
+11-11 14:01:30.948 10155  1419  1735 I ModuleSetMgr: Download of container feature vision.ica is disabled.
+11-11 14:01:30.948 10155  1419  1735 I ModuleSetMgr: Download of container feature wasmlibs is disabled.
+11-11 14:01:30.948 10148  2201  2201 I SignatureCheck: Signature check ok
+11-11 14:01:30.948 10155  1419  1735 I ModuleSetResolution: Pending container module APKs: []
+11-11 14:01:30.948 10155  1419  1735 I ModuleSetResolution: Pending non-container module APKs: []
+11-11 14:01:30.948  1000 31981 32224 D AidlBufferPool: bufferpool2 0xb40000763e8b94e8 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/14 (fetch/transfer)
+11-11 14:01:30.948 10155 32602 32629 I FontLog : (REDACTED) Received query %s, URI %s
+11-11 14:01:30.948  1000 31981 32224 D AidlBufferPool: bufferpool2 0xb40000763e8be828 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/54 (fetch/transfer)
+11-11 14:01:30.949  1000 31981 32224 D AidlBufferPool: bufferpool2 0xb40000763e8c03e8 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/42 (fetch/transfer)
+11-11 14:01:30.949 10155 32602  1379 I FontLog : (REDACTED) Received query %s, URI %s
+11-11 14:01:30.949  1000 31981 32224 D AidlBufferPool: bufferpool2 0xb40000763e8b9298 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 9/34 (fetch/transfer)
+11-11 14:01:30.949  1000 31981 32224 D AidlBufferPool: bufferpool2 0xb40000763e8c2d88 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/34 (fetch/transfer)
+11-11 14:01:30.949  1000 31981 32224 D AidlBufferPoolAcc: evictor expired: 5, evicted: 5
+11-11 14:01:30.950 10155 32602 32629 I FontLog : (REDACTED) Query [%s] resolved to %s
+11-11 14:01:30.950 10155  1419  1606 I GMS_MM_Logger: (REDACTED) Start time: %s
+11-11 14:01:30.950 10155  1419  1606 I GMS_MM_Logger: Started.
+11-11 14:01:30.951 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=org.mozilla.firefox, user=UserHandle{0}
+11-11 14:01:30.951 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.ebay.kleinanzeigen, user=UserHandle{0}
+11-11 14:01:30.952 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.mercariapp.mercari, user=UserHandle{0}
+11-11 14:01:30.952 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.whatsapp, user=UserHandle{0}
+11-11 14:01:30.953 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.instagram.android, user=UserHandle{0}
+11-11 14:01:30.953 10131  1787  1906 D WM-GreedyScheduler: Cancelling work ID 1fdf4ccc-8404-46f7-87c2-4cb56a621d87
+11-11 14:01:30.954 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.facebook.orca, user=UserHandle{0}
+11-11 14:01:30.955 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=jp.naver.line.android, user=UserHandle{0}
+11-11 14:01:30.955 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.snapchat.android, user=UserHandle{0}
+11-11 14:01:30.955 10173  1129  1641 I QuickPhrases.Manager: #QP List of active QuickPhrases is empty. Bringing the SodaQuickPhrasesFrontend down.
+11-11 14:01:30.955 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.microsoft.office.outlook, user=UserHandle{0}
+11-11 14:01:30.956 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.spotify.music, user=UserHandle{0}
+11-11 14:01:30.956 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.twitter.android, user=UserHandle{0}
+11-11 14:01:30.956 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.zhiliaoapp.musically, user=UserHandle{0}
+11-11 14:01:30.956  1000  1953  1955 I pixel-thermal: THERMAL_GENL_EVENT_CDEV_STATE_UPDATE: cdev_id=10 cdev_cur_state=6
+11-11 14:01:30.958  1000 31981  1312 D ConnectivityService: requestNetwork for uid/pid:10155/32602 activeRequest: null callbackRequest: 102 [NetworkRequest [ REQUEST id=103, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10155 RequestorUid: 10155 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: 0xffffffff
+11-11 14:01:30.958 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.facebook.katana, user=UserHandle{0}
+11-11 14:01:30.958 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.whatsapp, user=UserHandle{0}
+11-11 14:01:30.959 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.instagram.android, user=UserHandle{0}
+11-11 14:01:30.959 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.facebook.orca, user=UserHandle{0}
+11-11 14:01:30.959 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=jp.naver.line.android, user=UserHandle{0}
+11-11 14:01:30.959 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.snapchat.android, user=UserHandle{0}
+11-11 14:01:30.959 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.microsoft.office.outlook, user=UserHandle{0}
+11-11 14:01:30.960  1000 31981 32140 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=103, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10155 RequestorUid: 10155 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+11-11 14:01:30.960  1000 31981 32140 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=103, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10155 RequestorUid: 10155 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+11-11 14:01:30.960  1000 31981 32140 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=103, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10155 RequestorUid: 10155 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+11-11 14:01:30.960  1000 31981 32140 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=103, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10155 RequestorUid: 10155 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+11-11 14:01:30.960  1000 31981 32148 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 2]
+11-11 14:01:30.961 radio 32514 32514 D TNP     : onNetworkNeeded: Not applied. [NetworkRequest [ REQUEST id=103, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10155 RequestorUid: 10155 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ], mPriority=0, state=UNSATISFIED, mAttachedDataNetwork=null, created time=14:01:30.960, evaluation result=null]
+11-11 14:01:30.961 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.spotify.music, user=UserHandle{0}
+11-11 14:01:30.961  1000 31981  1374 D CompatChangeReporter: Compat change id reported: 319212206; UID 10155; state: ENABLED
+11-11 14:01:30.962  1000 31981 32148 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 0]
+11-11 14:01:30.963 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.twitter.android, user=UserHandle{0}
+11-11 14:01:30.963 10153  1094  1373 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.zhiliaoapp.musically, user=UserHandle{0}
+11-11 14:01:30.964 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.etsy.android, user=UserHandle{0}
+11-11 14:01:30.966  1080   803   816 D CHRE    : @ 6611.985: Nanoapp list request from client ID 2
+11-11 14:01:30.967  1080   803   816 D CHRE.HAL: Received a nanoapp list response for client 2
+11-11 14:01:30.967 10153  1094  1706 I AiAiEcho: Cross device timer feature not enabled, not displaying timers
+11-11 14:01:30.969 10173  1129  1629 I TRG.ConfigurationView: (REDACTED) Platform configuration for connection(%s) has changed(@%s):%s
+11-11 14:01:30.969 10173  1129  1629 I TRG.Connection: (REDACTED) On platform configuration update(@%s) in connection(%s).
+11-11 14:01:30.969 10173  1129  1629 I Ma-Entry-Triggering: (REDACTED) On platform configuration update(%s).
+11-11 14:01:30.969 10173  1129  1629 I Ma-Entry-Triggering: Received ConfigurationUpdate from Triggering API
+11-11 14:01:30.976 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.offerup, user=UserHandle{0}
+11-11 14:01:30.987 10143  1705  2117 W ziparchive: Unable to open '/product/priv-app/PrebuiltGmsCore/app_chimera/m/PrebuiltGmsCoreVic_MeasurementDynamite.dm': No such file or directory
+11-11 14:01:30.987 10143  1705  2117 W ziparchive: Unable to open '/product/priv-app/PrebuiltGmsCore/app_chimera/m/PrebuiltGmsCoreVic_MeasurementDynamite.dm': No such file or directory
+11-11 14:01:30.990 10243 32219 32219 I OpaEnabledReceiver: Dispatching OPA eligble = true; AGSA = true; OPA enabled = true
+11-11 14:01:30.990 10243 32219 32227 E ndroid.systemui: failed to connect to jdwp control socket: Permission denied
+11-11 14:01:30.990 10155 32602 32602 D BluetoothAdapter: registerBluetoothConnectionCallback()
+11-11 14:01:30.991 10082  2119  2171 D CompatChangeReporter: Compat change id reported: 311402873; UID 10082; state: ENABLED
+11-11 14:01:30.991 10082  2119  2171 D CompatChangeReporter: Compat change id reported: 323349338; UID 10082; state: ENABLED
+11-11 14:01:30.991 10155 32602 32602 I NearbyShared: BTConnStateMgr: BluetoothConnectionCallback registered.
+11-11 14:01:30.992  1000 31981 32359 D CompatChangeReporter: Compat change id reported: 311402873; UID 10082; state: ENABLED
+11-11 14:01:30.992  1000 31981 32359 D CompatChangeReporter: Compat change id reported: 323349338; UID 10082; state: ENABLED
+11-11 14:01:30.994 10182  1981  2227 W clouddpc: [Phlogger.java:lambda$logInternal$0:45] Shared storage file not found for com.google.android.libraries.consentverifier#com.google.android.apps.work.clouddpc
+11-11 14:01:30.995 10155 32602  2232 W chromium: [1111/140130.994859:WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+11-11 14:01:30.996 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.paypal.android.p2pmobile, user=UserHandle{0}
+11-11 14:01:30.996 10243 32219 32219 I OpaEnabledReceiver: Dispatching OPA eligble = true; AGSA = true; OPA enabled = true
+11-11 14:01:31.001  1080   803   816 D CHRE    : @ 6612.018: Nanoapp list request from client ID 2
+11-11 14:01:31.001  1080   803   816 D CHRE    : @ 6612.018: Parsed nanoapp message from host: app ID 0x476f6f676c00100b endpoint 0x0 msgType 0 payload size 10
+11-11 14:01:31.001  1080   803   816 D CHRE.HAL: Received a nanoapp list response for client 2
+11-11 14:01:31.002  1080   803   816 D CHRE.HAL: Received a nanoapp message from 0x476f6f676c00100b endpoint 0x0: Type 0x401 size 25 
+11-11 14:01:31.003  1080   803   816 I CHRE    : @ 6612.019: [NanoMinion] received MSG Type 0x70, Version 1, 6 bytes
+11-11 14:01:31.003  1080   803   816 I CHRE    : @ 6612.019: [AR] request.query
+11-11 14:01:31.003  1080   803   816 I CHRE    : @ 6612.019: [NanoMinion] sent MSG Type 0x71, Version 0, 17 bytes, MessageId 2
+11-11 14:01:31.003  1080   803   816 I CHRE    : @ 6612.019: [AR] send response=0
+11-11 14:01:31.003  1000 31981 31981 I notification_cancel_all: [10148,2201,com.google.android.GoogleCamera,0,0,32832,9,NULL]
+11-11 14:01:31.004 10148  2201  2238 D nativeloader: Load /product/priv-app/GoogleCamera/GoogleCamera.apk!/lib/arm64-v8a/libnative_crash_handler_jni.so using ns product-clns-8 from class loader (caller=/product/priv-app/GoogleCamera/GoogleCamera.apk): ok
+11-11 14:01:31.007 10148  2201  2237 W id.GoogleCamera: Accessing hidden field Ljava/util/Collections$SynchronizedCollection;->mutex:Ljava/lang/Object; (max-target-o, reflection, denied)
+11-11 14:01:31.008 10148  2201  2237 W id.GoogleCamera: Accessing hidden method Ljava/util/Collections$SynchronizedSet;-><init>(Ljava/util/Set;Ljava/lang/Object;)V (max-target-o, reflection, denied)
+11-11 14:01:31.008 10148  2201  2237 W id.GoogleCamera: Accessing hidden method Ljava/util/Collections$SynchronizedCollection;-><init>(Ljava/util/Collection;Ljava/lang/Object;)V (max-target-o, reflection, denied)
+11-11 14:01:31.012 10148  2201  2201 W CAM_A   : Called onCreate
+11-11 14:01:31.012 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.facebook.orca, user=UserHandle{0}
+11-11 14:01:31.012  1000  1953  1955 I pixel-thermal: THERMAL_GENL_EVENT_CDEV_STATE_UPDATE: cdev_id=10 cdev_cur_state=5
+11-11 14:01:31.015 10155 32602  1379 I FontLog : (REDACTED) Query [%s] resolved to %s
+11-11 14:01:31.019  1000 31981 32009 D ColorDisplayService: ColorDisplayService$NightDisplayTintController Animation cancelled: false to matrix: 
+11-11 14:01:31.019  1000 31981 32009 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+11-11 14:01:31.019  1000 31981 32009 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+11-11 14:01:31.019  1000 31981 32009 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+11-11 14:01:31.019  1000 31981  1374 I am_uid_active: 10148
+11-11 14:01:31.020  1000 31981 32022 I am_uid_running: 10150
+11-11 14:01:31.020  1000 31981 32022 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10150, packageName = null, attributionTag = null, token = android.os.Binder@5dd45db, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-11 14:01:31.024 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.facebook.lite, user=UserHandle{0}
+11-11 14:01:31.024 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.facebook.mlite, user=UserHandle{0}
+11-11 14:01:31.025 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.facebook.pages.app, user=UserHandle{0}
+11-11 14:01:31.025 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.fitbit.FitbitMobile, user=UserHandle{0}
+11-11 14:01:31.026 10153  1094  1439 D LauncherApps: getActivityList: No launchable activities found forpackageName=com.weightwatchers.mobile, user=UserHandle{0}

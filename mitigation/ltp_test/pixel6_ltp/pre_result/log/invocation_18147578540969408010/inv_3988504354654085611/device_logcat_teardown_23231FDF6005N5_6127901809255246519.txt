@@ -1,0 +1,99 @@
+11-10 19:21:32.641 10137  4443  4492 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:47 Impression: APP_LAUNCHED
+11-10 19:21:32.642 10137  4443  4443 I DialerShortcutsJobScheduler: com.android.dialer.shortcuts.ShortcutsJobScheduler.schedule:59 schedule
+11-10 19:21:32.642 10137  4443  4443 D CompatChangeReporter: Compat change id reported: 311402873; UID 10137; state: ENABLED
+11-10 19:21:32.642 10137  4443  4443 D CompatChangeReporter: Compat change id reported: 323349338; UID 10137; state: ENABLED
+11-10 19:21:32.642  1000  2164  2191 I sysui_multi_action: [757,1144,758,8,806,com.android.yadayada,871,com.android.yadayada.DisclaimerActivity]
+11-10 19:21:32.643 10137  4443  4443 I DialerShortcutsJobScheduler: com.android.dialer.shortcuts.ShortcutsJobScheduler.scheduleJobInternal:99 job already scheduled.
+11-10 19:21:32.644  1000  2164  2430 I am_uid_active: 10137
+11-10 19:21:32.645  1000  2164  2206 I am_uid_running: 10087
+11-10 19:21:32.646  1000  2164  2206 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10087, packageName = null, attributionTag = null, token = android.os.Binder@cef8cd1, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-10 19:21:32.646  1000  2164  2206 D CompatChangeReporter: Compat change id reported: 151861875; UID 10087; state: ENABLED
+11-10 19:21:32.648  1000  2164  2430 W ParceledListSlice: Element #22 is 20960 bytes.
+11-10 19:21:32.648  1000  2164  2430 W ParceledListSlice: Element #23 is 20996 bytes.
+11-10 19:21:32.648  1000  2164  2430 W ParceledListSlice: Element #24 is 20992 bytes.
+11-10 19:21:32.650  1000  2164  2430 W ParceledListSlice: Element #25 is 21016 bytes.
+11-10 19:21:32.650  1000  2164  2430 W ParceledListSlice: Element #26 is 20900 bytes.
+11-10 19:21:32.651  1000  2164  2430 W ParceledListSlice: Element #27 is 20748 bytes.
+11-10 19:21:32.651  1000  2164  2430 W ParceledListSlice: Element #28 is 20860 bytes.
+11-10 19:21:32.651  1000  2164  2430 W ParceledListSlice: Overly large reply size: 83548
+11-10 19:21:32.652 10150  3313  4498 I LPAutoUpdateWorker: #doWork
+11-10 19:21:32.654  root  1972  4499 I resolv  : GetAddrInfoHandler::run: {0 262144 0 983040 10139 0}
+11-10 19:21:32.661  root  1978  1978 D Zygote  : Forked child process 4502
+11-10 19:21:32.662 10150  3313  3417 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=058e540d-ffb0-4d15-9d43-7a804039356f, tags={ com.google.android.libraries.speech.modeldownload.languagepacks.backgroundtask.workmanager.LanguagePackAutoUpdateWorker } ]
+11-10 19:21:32.663  1000  2164  2207 I am_proc_start: [0,4502,10087,com.android.externalstorage,broadcast,{com.android.externalstorage/com.android.externalstorage.MountReceiver}]
+11-10 19:21:32.663  1000  2164  2207 I ActivityManager: Start proc 4502:com.android.externalstorage/u0a87 for broadcast {com.android.externalstorage/com.android.externalstorage.MountReceiver}
+11-10 19:21:32.665 10150  3313  3346 I LPDownloadSettingsState: Defaulting LP download condition to 2 as user has not edited settings.
+11-10 19:21:32.666 10150  3313  3346 I DefaultLPManager: #getAvailablePackages
+11-10 19:21:32.673 10087  4502  4502 I externalstorage: Using CollectorTypeCMC GC.
+11-10 19:21:32.674 10137  4443  4496 E ActivityThread: Failed to find provider info for androidx.car.app.connection
+11-10 19:21:32.675 10150  3313  3346 I tbd     : #getDownloadableLanguagePacks
+11-10 19:21:32.677 10150  3313  3346 I LanguagePackConfigImpl: Loaded languagepack (LP) flag value from latest config empty: []
+11-10 19:21:32.677 10087  4502  4502 E externalstorage: Not starting debugger since process cannot load the jdwp agent.
+11-10 19:21:32.677 10150  3313  3346 W SystemLPSourceImpl: #getAvailablePackages: Note there is not reason to call this method, as getInstalledPackages() returns the same LanguagePacks for this impl.
+11-10 19:21:32.679 10137  4443  4443 I DialerMainActivityStartupMonitor: com.android.dialer.startup.mainactivitystartup.MainActivityStartupMonitor.onApplicationCreated$lambda$0:32 mainActivityCreated: false
+11-10 19:21:32.681 10087  4502  4502 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+11-10 19:21:32.681 10131  3942  4103 I RcsClientLib: Connecting RcsEngineLifecycleServiceV2
+11-10 19:21:32.682 10131  3942  4314 I RcsClientLib: Connecting RcsEngineLifecycleServiceV2
+11-10 19:21:32.684 10131  3942  4314 W RcsClientLib: No CS.apk RCS service found. Is RCS running in Bugle?
+11-10 19:21:32.684 10188  4220  4308 I tflite  : Initialized TensorFlow Lite runtime.
+11-10 19:21:32.684 10188  4220  4308 W libc    : Access denied finding property "ro.mediatek.platform"
+11-10 19:21:32.684 10188  4220  4308 W libc    : Access denied finding property "ro.chipname"
+11-10 19:21:32.684 10188  4220  4308 W libc    : Access denied finding property "ro.hardware.chipname"
+11-10 19:21:32.685  1000  2164  2252 I am_proc_bound: [0,4502,com.android.externalstorage]
+11-10 19:21:32.685 10188  4220  4308 E tflite  : third_party/tensorflow/lite/core/subgraph.cc:1060 tensor.data.raw != nullptr was not true.
+11-10 19:21:32.685 10131  3942  4103 W RcsClientLib: No CS.apk RCS service found. Is RCS running in Bugle?
+11-10 19:21:32.685 10150  3313  3354 I AiAiTextClassifier: Deleting examples older than 1731151292682.
+11-10 19:21:32.689 10150  3313  3346 I DefaultLPManager: #getInstalledPackages
+11-10 19:21:32.689   nfc  3394  3584 D ForegroundUtils: Foreground UID status:
+11-10 19:21:32.689   nfc  3394  3584 D ForegroundUtils: UID: 10213 is in foreground: false
+11-10 19:21:32.689   nfc  3394  3584 D ForegroundUtils: UID: 10231 is in foreground: false
+11-10 19:21:32.689   nfc  3394  3584 D ForegroundUtils: UID: 10243 is in foreground: false
+11-10 19:21:32.689   nfc  3394  3584 D ForegroundUtils: UID: 10275 is in foreground: true
+11-10 19:21:32.690 10087  4502  4502 D nativeloader: Load libstats_jni.so using APEX ns com_android_os_statsd for caller /apex/com.android.os.statsd/javalib/framework-statsd.jar: ok
+11-10 19:21:32.692  root  1092  1092 D AOC     : A3:MSG: vsc_controller.cc, 532: VSC: [Device Pickup Sensor] requestSensorEvents: sensor 0x10001, period=20 latency=100m
+11-10 19:21:32.693  root  1092  1092 D AOC     : A3:MSG: usf_sensor.cc, 1573: USF: Received start sampling request for LSM6DSR Accelerometer (active:4).
+11-10 19:21:32.696 10150  3313  3346 I tbd     : #getInstalledPackages
+11-10 19:21:32.696 10150  3313  3346 I tbd     : MDD.getFileGroupsByFilter(langpack-domain_xx-XX_ver_zipfile)
+11-10 19:21:32.697 10173  3594  3820 D WM-SystemJobScheduler: Scheduling work ID d7805c7b-bc4f-493c-8acc-751ed5b3a63dJob ID 6
+11-10 19:21:32.698 10087  4502  4502 D nativeloader: Configuring clns-shared-7 for other apk /system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk. target_sdk_version=35, uses_libraries=, library_path=/system/priv-app/ExternalStorageProvider/lib/arm64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.android.externalstorage:/system/priv-app/ExternalStorageProvider:/system/lib64:/system_ext/lib64
+11-10 19:21:32.698 10087  4502  4502 D CompatChangeReporter: Compat change id reported: 202956589; UID 10087; state: ENABLED
+11-10 19:21:32.702 10087  4502  4502 V GraphicsEnvironment: Currently set values for:
+11-10 19:21:32.702 10087  4502  4502 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[com.android.angle, com.linecorp.b612.android, com.campmobile.snow, com.google.android.apps.tachyon]
+11-10 19:21:32.702 10087  4502  4502 V GraphicsEnvironment:   angle_gl_driver_selection_values=[angle, native, native, native]
+11-10 19:21:32.702 10087  4502  4502 V GraphicsEnvironment: com.android.externalstorage is not listed in per-application setting
+11-10 19:21:32.702 10087  4502  4502 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+11-10 19:21:32.706 10137  4443  4443 I DialerDialerBootReceiver: com.android.dialer.bootreceiver.DialerBootReceiver.onReceive:29 received ACTION_BOOT_COMPLETED
+11-10 19:21:32.706 10182  4166  4206 I clouddpc: [GmsPhenotypeHelper.java:lambda$registerAsync$5:148] Phenotype register success
+11-10 19:21:32.706 10137  4443  4443 I DialerShortcutsJobScheduler: com.android.dialer.shortcuts.ShortcutsJobScheduler.schedule:59 schedule
+11-10 19:21:32.706 10150  3313  3346 I DefaultLPManager: #getInstalledPackages
+11-10 19:21:32.706 10137  4443  4443 I DialerShortcutsJobScheduler: com.android.dialer.shortcuts.ShortcutsJobScheduler.scheduleJobInternal:99 job already scheduled.
+11-10 19:21:32.707 10150  3313  3346 I tbd     : #getInstalledPackages
+11-10 19:21:32.707 10150  3313  3346 I tbd     : MDD.getFileGroupsByFilter(langpack-domain_xx-XX_ver_zipfile)
+11-10 19:21:32.708 10137  4443  4443 I DialerAnnotatedCallLogRefreshStarterImpl: com.android.dialer.calllog.refresh.impl.AnnotatedCallLogRefreshStarterImpl.refreshWithoutDirtyCheck:48 refreshWithoutDirtyCheck
+11-10 19:21:32.708 10087  4502  4502 D ExternalStorage: After updating volumes, found 1 active roots
+11-10 19:21:32.709 10137  4443  4443 W CarApp.Conn: Null response from content provider when checking connection to the car, treating as disconnected
+11-10 19:21:32.709 10137  4443  4493 I DialerAnnotatedCallLogRefreshRequestRegulator: com.android.dialer.calllog.refresh.impl.AnnotatedCallLogRefreshRequestRegulator.throttleInternalSequentially:101 throttle sequentially
+11-10 19:21:32.710 10137  4443  4493 I DialerAnnotatedCallLogRefreshRequestRegulator: com.android.dialer.calllog.refresh.impl.AnnotatedCallLogRefreshRequestRegulator.throttleInternalSequentially:142 start refreshing, checkDirty=false
+11-10 19:21:32.710 10137  4443  4493 I DialerRefreshAnnotatedCallLogWorker: com.android.dialer.calllog.refresh.impl.RefreshAnnotatedCallLogWorker.refresh:129 submitting serialized refresh request
+11-10 19:21:32.712 10137  4443  4493 I DialerRefreshAnnotatedCallLogWorker: com.android.dialer.calllog.refresh.impl.RefreshAnnotatedCallLogWorker.checkDirtyAndRebuildIfNecessary:157 isDirty: true
+11-10 19:21:32.712 10137  4443  4443 I DialerCallLogReceiver: com.android.dialer.app.calllog.CallLogReceiver.onReceive:72 enter
+11-10 19:21:32.714 10173  3594  3820 D WM-SystemJobScheduler: Scheduling work ID 1f1bb075-7274-4445-b0cd-b7205448f41fJob ID 29
+11-10 19:21:32.715 10150  3313  3346 I DefaultLPManager: #getRequestedPackages
+11-10 19:21:32.715 10087  4502  4502 D ExternalStorage: After updating volumes, found 1 active roots
+11-10 19:21:32.715 10137  4443  4478 I DialerSpamDenylistDialerMoiraiAvailability: com.android.dialer.spam.moirai.spamdenylist.SpamDenylistDialerMoiraiAvailability.isAvailable:47 Disabled due to unknown sim ISO country code [CONTEXT ratelimit_period="1 MINUTES" ]
+11-10 19:21:32.716 10137  4443  4478 I DialerMoiraiIntegrationImpl: com.android.dialer.spam.moirai.impl.MoiraiIntegrationImpl.isAvailable:90 Disabled due to availability returning false for role: lms@69a7e57 [CONTEXT ratelimit_period="1 MINUTES" ]
+11-10 19:21:32.716 10150  3313  3346 I ZipLPPopulator: #addNewFileGroups
+11-10 19:21:32.716 10150  3313  3346 I tbd     : #getDownloadableLanguagePacks
+11-10 19:21:32.716 10150  3313  3346 I LanguagePackConfigImpl: Loaded languagepack (LP) flag value from latest config empty: []
+11-10 19:21:32.718 10137  4443  4493 I DialerRefreshAnnotatedCallLogWorker: com.android.dialer.calllog.refresh.impl.RefreshAnnotatedCallLogWorker.rebuild:187 filling systemCallLogDataSource
+11-10 19:21:32.723  1080   798   824 D CHRE    : @ 3486.115: Parsed nanoapp message from host: app ID 0x476f6f676c00100b endpoint 0x0 msgType 0 payload size 25
+11-10 19:21:32.723  1080   798   824 I CHRE    : @ 3486.116: [NanoMinion] received MSG Type 0x70, Version 1, 21 bytes
+11-10 19:21:32.723  1080   798   824 I CHRE    : @ 3486.116: [AR] request.config, request->has_config=1, model=4, enableDebugLog=0, armode=1, accel_interval_ms=20000000
+11-10 19:21:32.723  1080   798   824 I CHRE    : @ 3486.116: [AR] No transition custom config
+11-10 19:21:32.724 10137  4443  4443 I DialerLegacyCountryDetector: com.android.dialer.location.LegacyCountryDetector.getCurrentCountryIso:98 returning Redacted-2-chars
+11-10 19:21:32.727 10087  4502  4502 D ExternalStorage: After updating volumes, found 1 active roots
+11-10 19:21:32.728 10150  3313  3346 W SystemLPSourceImpl: #getRequestedPackages: There is not reason to call this method, as the result is always empty.
+11-10 19:21:32.728 10150  3313  3346 I DefaultLPManager: #getAvailablePackages
+11-10 19:21:32.729 10150  3313  3346 I tbd     : #getDownloadableLanguagePacks
+11-10 19:21:32.729 10150  3313  3346 I LanguagePackConfigImpl: Loaded languagepack (LP) flag value from latest config empty: []
+11-10 19:21:32.729 10150  3313  3346 W SystemLPSourceImpl: #getAvailablePackages: Note there is not reason to call this method, as getInstalledPackages() returns the same LanguagePacks for this impl.

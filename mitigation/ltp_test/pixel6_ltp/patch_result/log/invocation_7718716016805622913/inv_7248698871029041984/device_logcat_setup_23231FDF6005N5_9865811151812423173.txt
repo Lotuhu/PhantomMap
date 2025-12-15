@@ -1,0 +1,645 @@
+
+========== beginning of new [logcat] output ==========
+--------- beginning of events
+01-01 08:00:00.436  logd   413   413 I auditd  : type=2000 audit(0.0:1): state=initialized audit_enabled=0 res=1
+11-11 12:11:11.812  logd   413   413 I auditd  : type=1403 audit(0.0:2): auid=4294967295 ses=4294967295 lsm=selinux res=1
+11-11 12:11:11.812  logd   413   413 I auditd  : type=1404 audit(0.0:3): enforcing=1 old_enforcing=0 auid=4294967295 ses=4294967295 enabled=1 old-enabled=1 lsm=selinux res=1
+11-11 12:11:11.876  root     1     1 I auditd  : type=1107 audit(0.0:4): uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=ro.build.device_family pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0' bug=b/315104713
+11-11 12:11:12.612  root    11    11 I auditd  : type=1400 audit(0.0:5): avc:  denied  { search } for  comm="kworker/u32:0" name="regmap" dev="debugfs" ino=2058 scontext=u:r:kernel:s0 tcontext=u:object_r:vendor_regmap_debugfs:s0 tclass=dir permissive=0
+11-11 12:11:12.636  root    11    11 I auditd  : type=1400 audit(0.0:6): avc:  denied  { search } for  comm="kworker/u32:0" name="regmap" dev="debugfs" ino=2058 scontext=u:r:kernel:s0 tcontext=u:object_r:vendor_regmap_debugfs:s0 tclass=dir permissive=0
+11-11 12:11:12.640  root    11    11 I auditd  : type=1400 audit(0.0:7): avc:  denied  { search } for  comm="kworker/u32:0" name="max77759_chg" dev="debugfs" ino=21536 scontext=u:r:kernel:s0 tcontext=u:object_r:vendor_charger_debugfs:s0 tclass=dir permissive=0
+11-11 12:11:12.640  root    11    11 I auditd  : type=1400 audit(0.0:8): avc:  denied  { search } for  comm="kworker/u32:0" name="max77759_chg" dev="debugfs" ino=21536 scontext=u:r:kernel:s0 tcontext=u:object_r:vendor_charger_debugfs:s0 tclass=dir permissive=0
+11-11 12:11:12.640  root    11    11 I auditd  : type=1400 audit(0.0:9): avc:  denied  { search } for  comm="kworker/u32:0" name="max77759_chg" dev="debugfs" ino=21536 scontext=u:r:kernel:s0 tcontext=u:object_r:vendor_charger_debugfs:s0 tclass=dir permissive=0
+11-11 12:11:12.640  root    11    11 I auditd  : type=1400 audit(0.0:10): avc:  denied  { search } for  comm="kworker/u32:0" name="max77759_chg" dev="debugfs" ino=21536 scontext=u:r:kernel:s0 tcontext=u:object_r:vendor_charger_debugfs:s0 tclass=dir permissive=0
+--------- beginning of kernel
+11-11 12:11:13.501  root     0     0 I trusty  : boot args 0x*** 0x*** 0x1000 0x0
+11-11 12:11:13.501  root     0     0 I trusty  : initializing trusty (Project: slider, Build: 12285962, Built: 03:34:00 Aug 28 2024)
+11-11 12:11:13.505  1000   415   415 I snet_event_log: [121035042,-1,]
+11-11 12:11:13.509  1000   415   415 I auditd  : Multiple same specifications for vendor.google.wireless_charger.IWirelessCharger/default.
+11-11 12:11:13.511  1000   415   415 I auditd  : SELinux: Loaded service context from:
+11-11 12:11:13.511  1000   415   415 I auditd  : 		/system/etc/selinux/plat_service_contexts
+11-11 12:11:13.511  1000   415   415 I auditd  : 		/system_ext/etc/selinux/system_ext_service_contexts
+11-11 12:11:13.511  1000   415   415 I auditd  : 		/product/etc/selinux/product_service_contexts
+11-11 12:11:13.511  1000   415   415 I auditd  : 		/vendor/etc/selinux/vendor_service_contexts
+11-11 12:11:13.511  1000   415   415 I auditd  : 		/odm/etc/selinux/odm_service_contexts
+11-11 12:11:13.574  1000   417   417 I snet_event_log: [121035042,-1,]
+11-11 12:11:13.888  root   436   436 I auditd  : type=1400 audit(0.0:52): avc:  denied  { search } for  comm="modprobe" name="usb" dev="debugfs" ino=1040 scontext=u:r:insmod-sh:s0 tcontext=u:object_r:vendor_usb_debugfs:s0 tclass=dir permissive=0
+11-11 12:11:13.952  root   459   459 I auditd  : type=1400 audit(0.0:53): avc:  denied  { net_bind_service } for  comm="krfcommd" capability=10  scontext=u:r:kernel:s0 tcontext=u:r:kernel:s0 tclass=capability permissive=0 bug=b/340722537
+11-11 12:11:14.028  root   436   436 I auditd  : type=1400 audit(0.0:54): avc:  denied  { search } for  comm="modprobe" name="regmap" dev="debugfs" ino=2058 scontext=u:r:insmod-sh:s0 tcontext=u:object_r:vendor_regmap_debugfs:s0 tclass=dir permissive=0
+11-11 12:11:14.028  root   436   436 I auditd  : type=1400 audit(0.0:55): avc:  denied  { search } for  comm="modprobe" name="regmap" dev="debugfs" ino=2058 scontext=u:r:insmod-sh:s0 tcontext=u:object_r:vendor_regmap_debugfs:s0 tclass=dir permissive=0
+11-11 12:11:14.164  root   436   436 I auditd  : type=1400 audit(0.0:56): avc:  denied  { search } for  comm="modprobe" name="regmap" dev="debugfs" ino=2058 scontext=u:r:insmod-sh:s0 tcontext=u:object_r:vendor_regmap_debugfs:s0 tclass=dir permissive=0
+11-11 12:11:14.258  root     0     0 I trusty  : hwkey_srv: 617: committed=5/00000***/00000*** running=5/00000***/00000*** time=***ns
+11-11 12:11:14.267  root     0     0 I trusty  : fs_init_from_super():872: fs tp: loaded super block version 1, checkpoint exists: 0
+11-11 12:11:14.327  root     0     0 I trusty  : system_state_server: 80: trusty=0/0/0 prov=0/0/1/0/0 app=0/0 roll=0/0/0/0
+11-11 12:11:14.449  1017   475   504 I auditd  : SELinux: Loaded keystore2 context from:
+11-11 12:11:14.449  1017   475   504 I auditd  : 		/system/etc/selinux/plat_keystore2_key_contexts
+11-11 12:11:14.449  1017   475   504 I auditd  : 		/system_ext/etc/selinux/system_ext_keystore2_key_contexts
+11-11 12:11:14.449  1017   475   504 I auditd  : 		/product/etc/selinux/product_keystore2_key_contexts
+11-11 12:11:14.449  1017   475   504 I auditd  : 		/vendor/etc/selinux/vendor_keystore2_key_contexts
+11-11 12:11:16.098  root   584   584 I auditd  : SELinux: Loaded file context from:
+11-11 12:11:16.098  root   584   584 I auditd  : 		/system/etc/selinux/plat_file_contexts
+11-11 12:11:16.098  root   584   584 I auditd  : 		/system_ext/etc/selinux/system_ext_file_contexts
+11-11 12:11:16.098  root   584   584 I auditd  : 		/product/etc/selinux/product_file_contexts
+11-11 12:11:16.098  root   584   584 I auditd  : 		/vendor/etc/selinux/vendor_file_contexts
+11-11 12:11:16.098  root   584   584 I auditd  : 		/odm/etc/selinux/odm_file_contexts
+11-11 12:11:17.524  root     1     1 I auditd  : type=1400 audit(0.0:57): avc:  denied  { getattr } for  comm="init" path="/system/bin/atrace" dev="dm-1" ino=159 scontext=u:r:init:s0 tcontext=u:object_r:atrace_exec:s0 tclass=file permissive=0
+11-11 12:11:17.528  root     1     1 I auditd  : type=1400 audit(0.0:58): avc:  denied  { getattr } for  comm="init" path="/system/bin/bcc" dev="dm-1" ino=166 scontext=u:r:init:s0 tcontext=u:object_r:rs_exec:s0 tclass=file permissive=0
+11-11 12:11:17.532  root     1     1 I auditd  : type=1400 audit(0.0:59): avc:  denied  { getattr } for  comm="init" path="/system/bin/blkid" dev="dm-1" ino=168 scontext=u:r:init:s0 tcontext=u:object_r:blkid_exec:s0 tclass=file permissive=0
+11-11 12:11:17.564  root     1     1 I auditd  : type=1400 audit(0.0:60): avc:  denied  { getattr } for  comm="init" path="/system/bin/dnsmasq" dev="dm-1" ino=225 scontext=u:r:init:s0 tcontext=u:object_r:dnsmasq_exec:s0 tclass=file permissive=0
+11-11 12:11:17.596  root     1     1 I auditd  : type=1400 audit(0.0:61): avc:  denied  { getattr } for  comm="init" path="/system/bin/incident" dev="dm-1" ino=298 scontext=u:r:init:s0 tcontext=u:object_r:incident_exec:s0 tclass=file permissive=0
+11-11 12:11:17.596  root     1     1 I auditd  : type=1400 audit(0.0:62): avc:  denied  { getattr } for  comm="init" path="/system/bin/incident_helper" dev="dm-1" ino=300 scontext=u:r:init:s0 tcontext=u:object_r:incident_helper_exec:s0 tclass=file permissive=0
+11-11 12:11:17.608  root     1     1 I auditd  : type=1400 audit(0.0:63): avc:  denied  { getattr } for  comm="init" path="/system/bin/ld.mc" dev="dm-1" ino=325 scontext=u:r:init:s0 tcontext=u:object_r:rs_exec:s0 tclass=file permissive=0
+11-11 12:11:17.616  root     1     1 I auditd  : type=1400 audit(0.0:64): avc:  denied  { getattr } for  comm="init" path="/system/bin/logcat" dev="dm-1" ino=339 scontext=u:r:init:s0 tcontext=u:object_r:logcat_exec:s0 tclass=file permissive=0
+11-11 12:11:17.632  root     1     1 I auditd  : type=1400 audit(0.0:65): avc:  denied  { getattr } for  comm="init" path="/system/bin/migrate_legacy_obb_data" dev="dm-1" ino=362 scontext=u:r:init:s0 tcontext=u:object_r:migrate_legacy_obb_data_exec:s0 tclass=file permissive=0
+11-11 12:11:17.644  root     1     1 I auditd  : type=1400 audit(0.0:66): avc:  denied  { getattr } for  comm="init" path="/system/bin/netutils-wrapper-1.0" dev="dm-1" ino=391 scontext=u:r:init:s0 tcontext=u:object_r:netutils_wrapper_exec:s0 tclass=file permissive=0
+11-11 12:11:17.648  root     1     1 I auditd  : type=1400 audit(0.0:67): avc:  denied  { getattr } for  comm="init" path="/system/bin/otapreopt" dev="dm-1" ino=401 scontext=u:r:init:s0 tcontext=u:object_r:postinstall_dexopt_exec:s0 tclass=file permissive=0
+11-11 12:11:17.648  root     1     1 I auditd  : type=1400 audit(0.0:68): avc:  denied  { getattr } for  comm="init" path="/system/bin/otapreopt_chroot" dev="dm-1" ino=402 scontext=u:r:init:s0 tcontext=u:object_r:otapreopt_chroot_exec:s0 tclass=file permissive=0
+11-11 12:11:17.652  root     1     1 I auditd  : type=1400 audit(0.0:69): avc:  denied  { getattr } for  comm="init" path="/system/bin/otapreopt_script" dev="dm-1" ino=403 scontext=u:r:init:s0 tcontext=u:object_r:postinstall_exec:s0 tclass=file permissive=0
+11-11 12:11:17.660  root     1     1 I auditd  : type=1400 audit(0.0:70): avc:  denied  { getattr } for  comm="init" path="/system/bin/preopt2cachename" dev="dm-1" ino=417 scontext=u:r:init:s0 tcontext=u:object_r:preopt2cachename_exec:s0 tclass=file permissive=0
+11-11 12:11:17.672  root     1     1 I auditd  : type=1400 audit(0.0:71): avc:  denied  { getattr } for  comm="init" path="/system/bin/run-as" dev="dm-1" ino=441 scontext=u:r:init:s0 tcontext=u:object_r:runas_exec:s0 tclass=file permissive=0
+11-11 12:11:17.676  root     1     1 I auditd  : type=1400 audit(0.0:72): avc:  denied  { getattr } for  comm="init" path="/system/bin/sdcard" dev="dm-1" ino=446 scontext=u:r:init:s0 tcontext=u:object_r:sdcardd_exec:s0 tclass=file permissive=0
+11-11 12:11:17.692  root     1     1 I auditd  : type=1400 audit(0.0:73): avc:  denied  { getattr } for  comm="init" path="/system/bin/sgdisk" dev="dm-1" ino=462 scontext=u:r:init:s0 tcontext=u:object_r:sgdisk_exec:s0 tclass=file permissive=0
+11-11 12:11:17.692  root     1     1 I auditd  : type=1400 audit(0.0:74): avc:  denied  { getattr } for  comm="init" path="/system/bin/simpleperf" dev="dm-1" ino=470 scontext=u:r:init:s0 tcontext=u:object_r:simpleperf_exec:s0 tclass=file permissive=0
+11-11 12:11:17.696  root     1     1 I auditd  : type=1400 audit(0.0:75): avc:  denied  { getattr } for  comm="init" path="/system/bin/simpleperf_app_runner" dev="dm-1" ino=471 scontext=u:r:init:s0 tcontext=u:object_r:simpleperf_app_runner_exec:s0 tclass=file permissive=0
+11-11 12:11:17.708  root     1     1 I auditd  : type=1400 audit(0.0:76): avc:  denied  { getattr } for  comm="init" path="/system/bin/tcpdump" dev="dm-1" ino=498 scontext=u:r:init:s0 tcontext=u:object_r:tcpdump_exec:s0 tclass=file permissive=0
+11-11 12:11:17.716  root     1     1 I auditd  : type=1400 audit(0.0:77): avc:  denied  { getattr } for  comm="init" path="/system/bin/trace_redactor" dev="dm-1" ino=510 scontext=u:r:init:s0 tcontext=u:object_r:trace_redactor_exec:s0 tclass=file permissive=0
+11-11 12:11:17.720  root     1     1 I auditd  : type=1400 audit(0.0:78): avc:  denied  { getattr } for  comm="init" path="/system/bin/tradeinmode" dev="dm-1" ino=514 scontext=u:r:init:s0 tcontext=u:object_r:tradeinmode_exec:s0 tclass=file permissive=0
+11-11 12:11:17.736  root     1     1 I auditd  : type=1400 audit(0.0:79): avc:  denied  { getattr } for  comm="init" path="/system/bin/vold_prepare_subdirs" dev="dm-1" ino=548 scontext=u:r:init:s0 tcontext=u:object_r:vold_prepare_subdirs_exec:s0 tclass=file permissive=0
+11-11 12:11:19.006  root   754   754 I boot_progress_start: 10982
+--------- beginning of radio
+11-11 12:11:19.620 radio   843   843 I GRIL-H  : Radio Ext HAL Service 1.0 with HAL v1.3 is starting.
+11-11 12:11:19.620 radio   843   843 I GRIL-H  : RadioExt Initialize frequency arrays at start
+11-11 12:11:19.621 radio   843   854 D SIT-OEM : Modem IO: /dev/oem_ipc0
+11-11 12:11:19.621 radio   843   854 I SIT-OEM : ModemDataTransmitter Thread Start
+11-11 12:11:19.622 radio   843   856 I SIT-OEM : Start IO channel reader procedure
+11-11 12:11:19.622 radio   843   854 I SIT-OEM : Indication Read Thread Start
+11-11 12:11:19.622 radio   843   854 I GRIL-OEM: oem available
+11-11 12:11:19.624 radio   843   855 D SIT-OEM : [pollModemState] oldState=-1 newState=0
+11-11 12:11:19.624 radio   843   857 I SIT-OEM : Start Indication Queue reader procedure
+11-11 12:11:19.624 radio   843   855 D SIT-OEM : MODEM STATUS : STATE_BOOTING
+11-11 12:11:19.624 radio   843   856 I SIT-OEM : opened [6,/dev/oem_ipc0].
+11-11 12:11:19.628 radio   843   843 I GRIL-H  : RadioExt Service is ready
+11-11 12:11:19.779  root   754   754 I snet_event_log: [200284993,-1,]
+11-11 12:11:19.840  root     0     0 I trusty  : fs_init_from_super():872: fs tp: loaded super block version 1, checkpoint exists: 0
+11-11 12:11:19.861  root     0     0 I trusty  : fs_init_from_super():872: fs tdp: loaded super block version 1, checkpoint exists: 0
+11-11 12:11:19.848  root     1     1 I auditd  : type=1400 audit(0.0:80): avc:  denied  { write } for  comm="init" name="error_report_end" dev="tracefs" ino=23272 scontext=u:r:init:s0 tcontext=u:object_r:debugfs_bootreceiver_tracing:s0 tclass=dir permissive=0
+11-11 12:11:19.867  root     0     0 I trusty  : fs_init_from_super():880: fs td: clear requested, create empty, version 0
+11-11 12:11:19.871  root     0     0 I trusty  : apploader_policy_engine: 390: NON_CRITICAL_APP requested
+11-11 12:11:19.871  root     0     0 I trusty  : apploader_policy_engine: 400: Allowing app loading: passed policy: 8db26df6-9e77-4f61-b3c2-b88a788cbac2
+11-11 12:11:20.004  root   758   758 I snet_event_log: [200284993,-1,]
+11-11 12:11:20.054  root   754   754 I boot_progress_preload_start: 12030
+11-11 12:11:20.548 radio  1022  1022 I auditd  : type=1400 audit(0.0:81): avc:  denied  { read } for  comm="rfsd" name="u:object_r:vendor_cbd_prop:s0" dev="tmpfs" ino=393 scontext=u:r:rfsd:s0 tcontext=u:object_r:vendor_cbd_prop:s0 tclass=file permissive=0 bug=b/317734418
+11-11 12:11:20.765 radio  1026  1026 D RILD    : **RIL Daemon Started**
+11-11 12:11:20.765 radio  1026  1026 D RILD    : **RILd param count=1**
+11-11 12:11:20.818  root     0     0 I trusty  : [GF_TA][I][gf_modules][ta_version_info] SOFT VERSION INFO PRINT
+11-11 12:11:20.819  root     0     0 I trusty  : [GF_TA][I][gf_modules][ta_version_info] ANDROID_VERSION=android12.0
+11-11 12:11:20.819  root     0     0 I trusty  : [GF_TA][I][gf_modules][ta_version_info] TARGET_MODE=release
+11-11 12:11:20.819  root     0     0 I trusty  : [GF_TA][I][gf_modules][ta_version_info] PACKAGE_VERSION_CODE=26010162
+11-11 12:11:20.819  root     0     0 I trusty  : [GF_TA][I][gf_modules][ta_version_info] PACKAGE_VERSION_NAME=V26.01.01.62
+11-11 12:11:20.819  root     0     0 I trusty  : [GF_TA][I][gf_modules][ta_version_info] GIT_BRANCH=master
+11-11 12:11:20.819  root     0     0 I trusty  : [GF_TA][I][gf_modules][ta_version_info] COMMIT_ID=ed1d48b_af07f73_2cad877
+11-11 12:11:20.819  root     0     0 I trusty  : [GF_TA][I][gf_modules][ta_version_info] BUILD_TIME=2022.05.20_15:45:26
+11-11 12:11:20.819  root     0     0 I trusty  : [GF_TA][I][gf_modules][ta_version_info] TA_VERSION=ed1d48b_af07f73_2cad877_2022.05.20_15:45:26
+11-11 12:11:20.819  root     0     0 I trusty  : [GF_TA][I][gf_hw_dc][gf_hw_dc_init_function]  sensor_type=0x00000003
+11-11 12:11:20.819  root     0     0 I trusty  : [GF_TA][I][gf_hw_dc][gf_hw_dc_init_function]  init delmar_t 
+11-11 12:11:20.821  root     0     0 I trusty  : [GF_TA][I][gf_sensor_utils][print_ta_version_in_sensor_utils] TA_VERSION=ed1d48b_af07f73_2cad877_2022.05.20_15:45:26
+11-11 12:11:20.821  root     0     0 I trusty  : [GF_TA][I][gf_extension][gf_extension_create] debuggable:0
+11-11 12:11:20.833  root     0     0 I trusty  : [GF_TA][I][gf_hw][hw_detect_chip_type] detect chip type = 3
+11-11 12:11:20.838  root     0     0 I trusty  : [GF_TA][E][gf_sensor_customized][sensor_customized_do_init] hbm_mode=0
+11-11 12:11:20.838  root     0     0 I trusty  : [GF_TA][E][gf_sensor_customized][sensor_customized_do_init] support_local_hbm_mode=1
+11-11 12:11:20.838  root     0     0 I trusty  : [GF_TA][E][gf_hw][hw_has_flash] exit. err=GF_ERROR_BASE, errno=1000
+11-11 12:11:20.839  root     0     0 I trusty  : [GF_TA][E][gf_delmar_t_dc][delmar_read_vendor_id] smt1 vendor id =0000
+11-11 12:11:20.839  root     0     0 I trusty  : [GF_TA][E][gf_delmar_t_dc][delmar_read_vendor_id] smt2 vendor id =0000
+11-11 12:11:20.845 radio  1026  1026 D RILD    : RIL_Init argc = 3 clientId = 0
+11-11 12:11:20.846 radio  1026  1026 D RIL     : InitRilLog
+11-11 12:11:20.846 radio  1026  1026 D RIL     : InitRilLog: sEnableLogcat=1 sEnableLogCapture=1
+11-11 12:11:20.846 radio  1026  1026 D RIL     : InitRilLog: Log level is 4
+11-11 12:11:20.846 radio  1026  1026 D RIL     : InitRilLog: Log Category is 16777215
+11-11 12:11:20.846 radio  1026  1026 D RIL     : InitRilLog: RIL library build time : 2024-10-22 23:19:30
+11-11 12:11:20.880 radio  1026  1026 W RIL     : [RilContext_0] OnCreate Use Default ServiceFactory
+11-11 12:11:20.881 radio  1026  1026 E RIL     : [EmergencyCallHelper] Clear()
+11-11 12:11:20.888 radio  1026  1026 W RIL     : [RilContext_1] OnCreate Use Default ServiceFactory
+11-11 12:11:20.888 radio  1026  1026 E RIL     : [EmergencyCallHelper] Clear()
+11-11 12:11:20.942 radio  1026  1177 E RIL     : [PollModemState] oldState=-1 newState=0
+11-11 12:11:20.942 radio  1026  1177 E RIL     : MODEM STATUS crash handling mode = 2
+11-11 12:11:20.953 radio  1026  1026 D RILD    : RIL_Init rilInit completed
+11-11 12:11:20.953 radio  1026  1026 I RILC    : SIM_COUNT: 2
+11-11 12:11:20.953 radio  1026  1026 E RILC    : RIL_register: RIL version 15
+11-11 12:11:20.953 radio  1026  1026 I RILC    : s_registerCalled flag set, 1
+11-11 12:11:20.953 radio  1026  1026 I rild_exynos: s_commands size: 197
+11-11 12:11:20.953 radio  1026  1026 I rild_exynos: s_unsolResponses size: 68
+11-11 12:11:20.955 radio  1026  1176 W RIL     : OperatorNameTableDatabaseHelper MakeDB Don't need to create database and tables
+11-11 12:11:20.972  root     0     0 I trusty  : [GF_TA][E][gf_local_store_file_system][gf_load_data_in_partion]Sector 0 no data in block index = 0, seg_offset = 0
+11-11 12:11:20.973  root     0     0 I trusty  : [GF_TA][E][gf_local_store_file_system][gf_load_data_in_partion] exit. err=GF_ERROR_INVALID_DATA, errno=1024
+11-11 12:11:20.961 radio  1026  1026 D RILC    : registerService: starting android::hardware::radio::V1_6::IRadio slot1
+11-11 12:11:20.961 radio  1026  1026 D RILC    : registerService: starting android::hardware::radio::V1_6::IRadio slot2
+11-11 12:11:20.962 radio  1026  1026 I RILC    : RILHIDL called registerService
+11-11 12:11:20.962 radio  1026  1026 D RILD    : RIL_Init RIL_register completed
+11-11 12:11:20.962 radio  1026  1026 D RILD    : RIL_register_socket started
+11-11 12:11:20.962 radio  1026  1026 D RIL_UIM_SOCKET: Adding socket with id: 0
+11-11 12:11:20.962 radio  1026  1026 D RIL_UIM_SOCKET: Adding socket with id: 1
+11-11 12:11:20.962 radio  1026  1026 I RILC    : RIL_register_socket: calling registerService
+11-11 12:11:20.962 radio  1026  1026 D RIL_SAP : registerService: starting ISap slot1 for slotId 0
+11-11 12:11:20.962 radio  1026  1026 D RIL_SAP : registerService: started ISap slot1 status 0
+11-11 12:11:20.962 radio  1026  1026 D RIL_SAP : registerService: starting ISap slot2 for slotId 1
+11-11 12:11:20.964 radio  1026  1026 D RIL_SAP : registerService: started ISap slot2 status 0
+11-11 12:11:20.964 radio  1026  1026 D RILD    : RIL_register_socket completed
+11-11 12:11:20.964 radio  1026  1026 D RIL_EXTERNAL: registerService: starting IRadioExternal rilExternal
+11-11 12:11:20.967 radio  1026  1026 D RIL_EXTERNAL: registerService: rilExternal registered
+11-11 12:11:20.967 radio  1026  1026 D RILD    : RIL_External_Init completed
+11-11 12:11:20.967 radio  1026  1026 D rild_exynos: Calling rilc_thread_pool() for HIDL Service but do nothing
+11-11 12:11:20.967 radio  1026  1026 D RILD    : RIL_Init starting sleep loop
+11-11 12:11:20.976 radio  1026  1131 D RIL_EXTERNAL: setResponseFunctions_1_1: PID(1005)
+11-11 12:11:20.976 radio  1026  1131 D RIL_EXTERNAL: RilExternalManager::onNewClientConnect: name=PID(1005)
+11-11 12:11:20.977 radio  1026  1131 D RILC    : IsMultiSimEnabled 
+11-11 12:11:20.977 radio  1026  1131 D RILC    : IsMultiSimEnabled return false
+11-11 12:11:20.977 radio  1026  1131 D RIL_EXTERNAL: onNewClientConnect RilExternalClient:{clientId=0, name=PID(1005)}
+11-11 12:11:20.977 radio  1026  1131 D RIL_EXTERNAL: newClietnId=0
+11-11 12:11:20.977  root     0     0 I trusty  : [GF_TA][I][gf_delmar_sensor][sensor_do_init] sensor 0 cf_mark = 1 cf_mask_type = 5, optical_type = 14
+11-11 12:11:20.977  root     0     0 I trusty  : [GF_TA][I][gf_delmar_sensor][sensor_do_init] sg num = 4
+11-11 12:11:20.977  root     0     0 I trusty  : [GF_TA][I][gf_delmar_sensor][sensor_do_init] bg version = 1
+11-11 12:11:20.977  root     0     0 I trusty  : [GF_TA][E][gf_hw_utils][gf_get_c_chip_type] exit. err=GF_ERROR_CHIP_TYPE_INCORRECT, errno=1528
+11-11 12:11:20.977  root     0     0 I trusty  : [GF_TA][I][gf_delmar_sensor][sensor_do_init] get c chip type err:1528, maybe not g6x, not break
+11-11 12:11:20.977  root     0     0 I trusty  : [GF_TA][I][gf_delmar_sensor][sensor_do_init] fw_version = 
+11-11 12:11:20.977  root     0     0 I trusty  : [GF_TA][E][gf_delmar_t_dc][init_default_config] load DELMAR_SENSOR_TYPE_SINGLE_T_SE5 config.
+11-11 12:11:20.977  root     0     0 I trusty  : [GF_TA][I][gf_delmar_t_dc][init_default_config] idle config, addr: 0x166, val: 0x4
+11-11 12:11:20.977  root     0     0 I trusty  : [GF_TA][I][gf_delmar_t_dc][init_default_config] idle config, addr: 0x13a, val: 0x0
+11-11 12:11:20.977  root     0     0 I trusty  : [GF_TA][I][gf_hw_utils][gf_get_pga_gain_value] sensor index = 0 gain_value=4.113830
+11-11 12:11:20.988  root     0     0 I trusty  : [GF_TA][I][gf_hw_dc][hw_init_chip_config] Data process version(Mixed):DataProcMixed_V1.0.25 
+11-11 12:11:20.991  root     0     0 I trusty  : [GF_TA][I][gf_algo_common][algo_check_config] max_fingers=32
+11-11 12:11:20.991  root     0     0 I trusty  : [GF_TA][I][gf_algo_common][algo_check_config] max_fingers_per_user=5
+11-11 12:11:20.991  root     0     0 I trusty  : [GF_TA][I][gf_algo_common][algo_check_config] enrolling_min_templates=40
+11-11 12:11:20.991  root     0     0 I trusty  : [GF_TA][I][gf_algo_common][algo_check_config] valid_image_quality_threshold=15
+11-11 12:11:20.991  root     0     0 I trusty  : [GF_TA][I][gf_algo_common][algo_check_config] valid_image_area_threshold=65
+11-11 12:11:20.991  root     0     0 I trusty  : [GF_TA][I][gf_algo_common][algo_check_config] duplicate_finger_overlay_score=70
+11-11 12:11:20.991  root     0     0 I trusty  : [GF_TA][I][gf_algo_common][algo_check_config] increase_rate_between_stitch_info=10
+11-11 12:11:20.991  root     0     0 I trusty  : [GF_TA][I][gf_algo_common][algo_check_config] forbidden_enroll_duplicate_fingers=0
+11-11 12:11:20.991  root     0     0 I trusty  : [GF_TA][I][gf_algo_common][algo_check_config] authenticate_order=0
+11-11 12:11:20.991  root     0     0 I trusty  : [GF_TA][I][gf_algo_common][algo_check_config] template_update_save_threshold=20
+11-11 12:11:20.991  root     0     0 I trusty  : [GF_TA][E][gf_cali][cali_init] start cali inti lb mode = 0.
+11-11 12:11:21.004  root     1     1 I auditd  : type=1107 audit(0.0:82): uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=telephony.ril.modem_bin_status pid=332 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0' bug=b/315104713
+11-11 12:11:21.200  logd   413   426 I auditd  : type=1403 audit(0.0:83): auid=4294967295 ses=4294967295 lsm=selinux res=1
+11-11 12:11:21.258  1000   415   415 I auditd  : avc:  op=load_policy lsm=selinux seqno=2 res=1
+11-11 12:11:21.259  1000   415   415 I auditd  : Multiple same specifications for vendor.google.wireless_charger.IWirelessCharger/default.
+11-11 12:11:21.260  1000   415   415 I auditd  : SELinux: Loaded service context from:
+11-11 12:11:21.260  1000   415   415 I auditd  : 		/system/etc/selinux/plat_service_contexts
+11-11 12:11:21.260  1000   415   415 I auditd  : 		/system_ext/etc/selinux/system_ext_service_contexts
+11-11 12:11:21.260  1000   415   415 I auditd  : 		/product/etc/selinux/product_service_contexts
+11-11 12:11:21.260  1000   415   415 I auditd  : 		/vendor/etc/selinux/vendor_service_contexts
+11-11 12:11:21.260  1000   415   415 I auditd  : 		/odm/etc/selinux/odm_service_contexts
+11-11 12:11:21.313  1000   416   416 I auditd  : avc:  op=load_policy lsm=selinux seqno=2 res=1
+11-11 12:11:21.349  root   754   754 I boot_progress_preload_end: 13325
+11-11 12:11:21.412  root     0     0 I trusty  : [GF_TA][I][gf_algo_adapter][gf_adt_fp_preprocess_init] MoireFilterVersion=Moire_v_2.01.13
+11-11 12:11:21.464  logd   413   426 I auditd  : type=1403 audit(0.0:84): auid=4294967295 ses=4294967295 lsm=selinux res=1
+11-11 12:11:21.487  root     0     0 I trusty  : [GF_TA][I][gf_algo_adapter][gf_adt_fp_preprocess_init] MoireFilterVersion=Moire_v_2.01.13
+11-11 12:11:21.492  1000   415   415 I auditd  : avc:  op=load_policy lsm=selinux seqno=3 res=1
+11-11 12:11:21.492  1000   415   415 I auditd  : Multiple same specifications for vendor.google.wireless_charger.IWirelessCharger/default.
+11-11 12:11:21.493  1000   415   415 I auditd  : SELinux: Loaded service context from:
+11-11 12:11:21.493  1000   415   415 I auditd  : 		/system/etc/selinux/plat_service_contexts
+11-11 12:11:21.493  1000   415   415 I auditd  : 		/system_ext/etc/selinux/system_ext_service_contexts
+11-11 12:11:21.493  1000   415   415 I auditd  : 		/product/etc/selinux/product_service_contexts
+11-11 12:11:21.493  1000   415   415 I auditd  : 		/vendor/etc/selinux/vendor_service_contexts
+11-11 12:11:21.493  1000   415   415 I auditd  : 		/odm/etc/selinux/odm_service_contexts
+11-11 12:11:21.589  root     0     0 I trusty  : [GF_TA][I][gf_algo_adapter][gf_adt_fp_preprocess_init] MoireFilterVersion=Moire_v_2.01.13
+11-11 12:11:21.640  logd   413   426 I auditd  : type=1403 audit(0.0:85): auid=4294967295 ses=4294967295 lsm=selinux res=1
+11-11 12:11:21.656  root     0     0 I trusty  : [GF_TA][I][gf_algo_adapter][gf_adt_fp_preprocess_init] MoireFilterVersion=Moire_v_2.01.13
+11-11 12:11:21.674  root     0     0 I trusty  : [GF_TA][E][gf_delmar_t_dc][delmar_get_smt_signal_ratio] exit. err=GF_ERROR_GET_OTP_INFO_FAILED, errno=1069
+11-11 12:11:21.674  root     0     0 I trusty  : [GF_TA][E][gf_hw_dc][hw_get_smt_signal_ratio] exit. err=GF_ERROR_GET_OTP_INFO_FAILED, errno=1069
+11-11 12:11:21.674  root     0     0 I trusty  : [GF_TA][E][gf_delmar_ta][gf_init_smt_signal_ratio_data] exit. err=GF_ERROR_GET_OTP_INFO_FAILED, errno=1069
+11-11 12:11:21.674  root     0     0 I trusty  : [GF_TA][I][gf_algo_adapter][gf_adt_fp_preprocess_init] MoireFilterVersion=Moire_v_2.01.13
+11-11 12:11:21.674  root     0     0 I trusty  : [GF_TA][E][gf_cali][cali_after_init] cali_info=0x***, cali_info->pstPreProc=0
+11-11 12:11:21.718  1000   415   415 I auditd  : avc:  op=load_policy lsm=selinux seqno=4 res=1
+11-11 12:11:21.719  1000   415   415 I auditd  : Multiple same specifications for vendor.google.wireless_charger.IWirelessCharger/default.
+11-11 12:11:21.720  1000   415   415 I auditd  : SELinux: Loaded service context from:
+11-11 12:11:21.720  1000   415   415 I auditd  : 		/system/etc/selinux/plat_service_contexts
+11-11 12:11:21.720  1000   415   415 I auditd  : 		/system_ext/etc/selinux/system_ext_service_contexts
+11-11 12:11:21.720  1000   415   415 I auditd  : 		/product/etc/selinux/product_service_contexts
+11-11 12:11:21.720  1000   415   415 I auditd  : 		/vendor/etc/selinux/vendor_service_contexts
+11-11 12:11:21.720  1000   415   415 I auditd  : 		/odm/etc/selinux/odm_service_contexts
+11-11 12:11:21.871  1000  1259  1259 I system_server_start: [1,13846,13846]
+11-11 12:11:21.872  1000  1259  1259 I boot_progress_system_run: 13848
+11-11 12:11:21.893  1000   416   416 I auditd  : avc:  op=load_policy lsm=selinux seqno=4 res=1
+11-11 12:11:22.047  root     0     0 I trusty  : [GF_TA][I][gf_algo_test_adapter][get_product_test_other_version] product version = MPALGO_01.00.00.27.01-A.109.10.23.30
+11-11 12:11:22.047  root     0     0 I trusty  : [GF_TA][I][gf_delmar_algo][algo_do_init] algorithm version:Shenzhen_v_2.02.02.42.03.56
+11-11 12:11:22.047  root     0     0 I trusty  : [GF_TA][I][gf_delmar_algo][algo_do_init] preprocess version:Preprocess_v_2.02.02.35.56
+11-11 12:11:22.047  root     0     0 I trusty  : [GF_TA][I][gf_delmar_algo][algo_do_init] production version:MPALGO_01.00.00.27.01-A.109.10.23.30
+11-11 12:11:22.047  root     0     0 I trusty  : [GF_TA][I][gf_algo_adapter][gf_adt_get_fake_version] af for g6 opt7
+11-11 12:11:22.047  root     0     0 I trusty  : [GF_TA][I][gf_algo_af][af_get_version] Fake algo version : GF_ASP_4.01.31.02
+--------- beginning of system
+11-11 12:11:22.120  1000  1259  1415 I SystemConfig: Reading permissions from /vendor/etc/permissions/android.hardware.usb.accessory.xml
+11-11 12:11:22.120  1000  1259  1415 I SystemConfig: Reading permissions from /vendor/etc/permissions/android.hardware.nfc.hcef.xml
+11-11 12:11:22.121  1000  1259  1259 D SystemServerTiming: DeviceIdentifiersPolicyService
+11-11 12:11:22.121  1000  1259  1259 I SystemServiceManager: Starting com.android.server.os.DeviceIdentifiersPolicyService
+11-11 12:11:22.121  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/preinstalled-packages-product-pixel-2018-and-newer.xml
+11-11 12:11:22.122  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/allowlist_com.shannon.imsservice.xml
+11-11 12:11:22.122  1000  1259  1259 D SystemServerTiming: StartFeatureFlagsService
+11-11 12:11:22.122  1000  1259  1259 I SystemServiceManager: Starting com.android.server.flags.FeatureFlagsService
+11-11 12:11:22.122  1000  1259  1259 D FeatureFlagsService: Started Feature Flag Service
+11-11 12:11:22.122  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/preinstalled-packages-product-pixel-2017-and-newer.xml
+11-11 12:11:22.123  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/google-system-apps-update-ownership.xml
+11-11 12:11:22.123  1000  1259  1259 D SystemServerTiming: UriGrantsManagerService
+11-11 12:11:22.123  1000  1259  1259 I SystemServiceManager: Starting com.android.server.uri.UriGrantsManagerService$Lifecycle
+11-11 12:11:22.123  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/pixel_experience_2017.xml
+11-11 12:11:22.124  1000  1259  1259 D SystemServerTiming: StartPowerStatsService
+11-11 12:11:22.124  1000  1259  1259 I SystemServiceManager: Starting com.android.server.powerstats.PowerStatsService
+11-11 12:11:22.124  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/pixel_experience_2021.xml
+11-11 12:11:22.124  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/preinstalled-packages-product-pixel-2019-and-newer.xml
+11-11 12:11:22.125  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/contextual_search.xml
+11-11 12:11:22.125  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/google-install-constraints-package-allowlist.xml
+11-11 12:11:22.125  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/nga.xml
+11-11 12:11:22.126  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/nexus.xml
+11-11 12:11:22.126  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/google-initial-package-stopped-states.xml
+11-11 12:11:22.126  1000  1259  1259 D SystemServerTiming: StartIStatsService
+11-11 12:11:22.127  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/preinstalled-packages-platform-handheld-product.xml
+11-11 12:11:22.127  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/pixel_2017-initial-package-stopped-states.xml
+11-11 12:11:22.127  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/pixel_experience_2019.xml
+11-11 12:11:22.128  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/preinstalled-packages-platform-overlays.xml
+11-11 12:11:22.128  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/dreamliner.xml
+11-11 12:11:22.129  1000  1259  1259 D SystemServerTiming: MemtrackProxyService
+11-11 12:11:22.129  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/pixel_experience_2021_midyear.xml
+11-11 12:11:22.129  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/game_service.xml
+11-11 12:11:22.129  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/vendor-apex-allowlist.xml
+11-11 12:11:22.130  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/GoogleCamera_6gb_or_more_ram.xml
+11-11 12:11:22.130  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/google.xml
+11-11 12:11:22.130  1000  1259  1415 I SystemConfig: Adding association: com.google.android.as <- com.android.bluetooth
+11-11 12:11:22.131  1000  1259  1415 I SystemConfig: Adding association: com.google.android.as <- com.android.bluetooth.services
+11-11 12:11:22.131  1000  1259  1415 I SystemConfig: Adding association: com.google.android.as <- com.android.providers.contacts
+11-11 12:11:22.131  1000  1259  1415 I SystemConfig: Adding association: com.google.android.as <- com.android.providers.media
+11-11 12:11:22.131  1000  1259  1415 I SystemConfig: Adding association: com.google.android.as <- com.android.providers.telephony
+11-11 12:11:22.131  1000  1259  1415 I SystemConfig: Adding association: com.google.android.as <- com.android.systemui
+11-11 12:11:22.131  1000  1259  1415 I SystemConfig: Adding association: com.google.android.as <- com.google.android.bluetooth
+11-11 12:11:22.131  1000  1259  1415 I SystemConfig: Adding association: com.google.android.as <- com.google.android.bluetooth.services
+11-11 12:11:22.131  1000  1259  1415 I SystemConfig: Adding association: com.google.android.as <- com.google.android.providers.media.module
+11-11 12:11:22.131  1000  1259  1415 I SystemConfig: Adding association: com.google.android.as <- com.google.android.as.oss
+11-11 12:11:22.131  1000  1259  1415 I SystemConfig: Adding association: com.google.android.as.oss <- com.google.android.as
+11-11 12:11:22.131  1000  1259  1415 I SystemConfig: Adding association: com.google.android.as.oss <- com.google.android.aicore
+11-11 12:11:22.131  1000  1259  1415 I SystemConfig: Adding association: com.google.android.as.oss <- com.google.android.apps.nexuslauncher
+11-11 12:11:22.131  1000  1259  1415 W SystemConfig: Tag automatic-rollback-denylisted-app is unknown in /product/etc/sysconfig/google.xml at START_TAG (empty) <automatic-rollback-denylisted-app package='com.android.vending'>@145:72 in java.io.FileReader@ea7a50a
+11-11 12:11:22.131  1000  1259  1415 W SystemConfig: Tag automatic-rollback-denylisted-app is unknown in /product/etc/sysconfig/google.xml at START_TAG (empty) <automatic-rollback-denylisted-app package='com.google.android.gms'>@146:75 in java.io.FileReader@ea7a50a
+11-11 12:11:22.131  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/google_build.xml
+11-11 12:11:22.131  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/google-hiddenapi-package-whitelist.xml
+11-11 12:11:22.132  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/pixel_experience_2020.xml
+11-11 12:11:22.132  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/pixel_experience_2018.xml
+11-11 12:11:22.132  1000  1259  1415 I SystemConfig: Adding association: com.google.android.as.oss <- com.google.android.odad
+11-11 12:11:22.132  1000  1259  1415 I SystemConfig: Adding association: com.google.android.odad <- com.google.android.as.oss
+11-11 12:11:22.132  1000  1259  1415 I SystemConfig: Adding association: com.google.android.odad <- com.android.providers.telephony
+11-11 12:11:22.132  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/google_fi.xml
+11-11 12:11:22.133  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/pixel_experience_2020_midyear.xml
+11-11 12:11:22.133  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/quick_tap.xml
+11-11 12:11:22.133  1000  1259  1259 D SystemServerTiming: StartAccessCheckingService
+11-11 12:11:22.133  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/google-staged-installer-whitelist.xml
+11-11 12:11:22.133  1000  1259  1259 I SystemServiceManager: Starting com.android.server.permission.access.AccessCheckingService
+11-11 12:11:22.133  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/pixel_experience_2019_midyear.xml
+11-11 12:11:22.134  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/allowlist_com.android.omadm.service.xml
+11-11 12:11:22.134  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/adaptivecharging.xml
+11-11 12:11:22.134  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/sysconfig/preinstalled-packages-platform-telephony-product.xml
+11-11 12:11:22.135  1000  1259  1259 D SystemServerTiming: StartActivityManager
+11-11 12:11:22.135  1000  1259  1259 I SystemServiceManager: Starting com.android.server.wm.ActivityTaskManagerService$Lifecycle
+11-11 12:11:22.135  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/com.google.pixel.camera.services.cameraidremapper.impl.xml
+11-11 12:11:22.135  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/com.verizon.services.xml
+11-11 12:11:22.135  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/com.android.sdm.plugins.connmo.xml
+11-11 12:11:22.136  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/com.google.android.apps.dreamliner.xml
+11-11 12:11:22.136  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/split-permissions-google.xml
+11-11 12:11:22.136  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/android.hardware.telephony.euicc.xml
+11-11 12:11:22.137  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/com.android.imsserviceentitlement.xml
+11-11 12:11:22.137  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/com.android.sdm.plugins.diagmon.xml
+11-11 12:11:22.137  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/com.android.sdm.plugins.dcmo.xml
+11-11 12:11:22.138  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/com.google.omadm.trigger.xml
+11-11 12:11:22.138  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/com.verizon.apn.xml
+11-11 12:11:22.139  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/com.google.android.hardwareinfo.xml
+11-11 12:11:22.139  1000  1259  1259 I SystemServiceManager: Starting com.android.server.am.ActivityManagerService$Lifecycle
+11-11 12:11:22.139  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/com.google.android.apps.diagnosticstool.xml
+11-11 12:11:22.140  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/androidx.camera.extensions.impl.xml
+11-11 12:11:22.140  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/android.software.angle.xml
+11-11 12:11:22.140  1000  1259  1259 I ActivityManager: Memory class: 256
+11-11 12:11:22.140  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/privapp-permissions-glasses-core.xml
+11-11 12:11:22.141  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/com.google.SSRestartDetector.xml
+11-11 12:11:22.141  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/com.google.android.dialer.support.xml
+11-11 12:11:22.142  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/com.google.android.odad.xml
+11-11 12:11:22.142  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/com.google.pixel.camera.services.lyricconfigprovider.impl.xml
+11-11 12:11:22.142  1000  1259  1425 I Binder  : Setting heavy hitter watcher config: false, 0, 0.0
+11-11 12:11:22.143  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/com.google.pixel.camera.connectivity.impl.xml
+11-11 12:11:22.143  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/com.android.omadm.service.xml
+11-11 12:11:22.143  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/privapp-permissions-google-p.xml
+11-11 12:11:22.149  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/com.google.android.apps.setupwizard.searchselector.xml
+11-11 12:11:22.150  1000  1259  1415 I SystemConfig: Reading permissions from /product/etc/permissions/features-verizon.xml
+11-11 12:11:22.151  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/sysconfig/sysconfig_com.google.android.iwlan.xml
+11-11 12:11:22.151  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/sysconfig/sysconfig_com.google.pixel.iwlan.xml
+11-11 12:11:22.151  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/sysconfig/preinstalled-packages-com.android.google.avatarpicker.xml
+11-11 12:11:22.152  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/sysconfig/android.telephony.satellite.xml
+11-11 12:11:22.152  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/com.android.settings.xml
+11-11 12:11:22.153  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/oemrilhook.xml
+11-11 12:11:22.153  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/com.google.android.camera.experimental2022_system.xml
+11-11 12:11:22.153  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/com.shannon.qualifiednetworksservice.xml
+11-11 12:11:22.154  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/com.google.android.apps.pixel.dcservice.xml
+11-11 12:11:22.154  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/com.google.euiccpixel.xml
+11-11 12:11:22.154  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/vzw_mvs_permissions.xml
+11-11 12:11:22.154  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/com.android.systemui.xml
+11-11 12:11:22.155  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/privapp-permlist_com.google.pixel.iwlan.xml
+11-11 12:11:22.155  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/com.google.pixel.camera.services.lyricconfigprovider.xml
+11-11 12:11:22.155  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/com.google.pixel.camera.services.cameraidremapper.xml
+11-11 12:11:22.156  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/com.google.pixel.camera.connectivity.xml
+11-11 12:11:22.156  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/com.samsung.slsi.telephony.oemril.xml
+11-11 12:11:22.158  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/google-ril.xml
+11-11 12:11:22.158  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/com.google.android.camera.extensions.xml
+11-11 12:11:22.158  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/com.android.launcher3.xml
+11-11 12:11:22.159  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/com.shannon.rcsservice.xml
+11-11 12:11:22.159  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/privapp-permissions-google-se.xml
+11-11 12:11:22.160  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/com.android.omadm.radioconfig.xml
+11-11 12:11:22.160  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml
+11-11 12:11:22.160  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/privapp-permlist_com.google.android.iwlan.xml
+11-11 12:11:22.161  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/androidx.window.sidecar.xml
+11-11 12:11:22.161  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/androidx.window.extensions.xml
+11-11 12:11:22.161  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/com.google.android.factoryota.xml
+11-11 12:11:22.161  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/com.google.euiccpixel.permissions.xml
+11-11 12:11:22.162  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/com.shannon.imsservice.xml
+11-11 12:11:22.162  1000  1259  1415 I SystemConfig: Reading permissions from /system_ext/etc/permissions/com.google.android.camerax.extensions.xml
+11-11 12:11:22.163  1000  1259  1415 I SystemConfig: Reading permissions from /apex/com.android.btservices/etc/permissions/privapp_allowlist_com.google.android.bluetooth.xml
+11-11 12:11:22.164  1000  1259  1415 I SystemConfig: Reading permissions from /apex/com.android.nfcservices/etc/permissions/privapp_allowlist_com.android.nfc.xml
+11-11 12:11:22.166  1000  1259  1415 I SystemConfig: Reading permissions from /apex/com.android.devicelock/etc/permissions/com.google.android.devicelockcontroller.xml
+11-11 12:11:22.167  1000  1259  1415 I SystemConfig: Reading permissions from /apex/com.android.permission/etc/permissions/privapp_allowlist_com.google.android.permissioncontroller.xml
+11-11 12:11:22.168  1000  1259  1415 I SystemConfig: Reading permissions from /apex/com.android.adservices/etc/permissions/privapp_allowlist_com.google.android.adservices.api.xml
+11-11 12:11:22.168  1000  1259  1415 I SystemConfig: Reading permissions from /apex/com.android.adservices/etc/permissions/com.android.adservices.sdksandbox.xml
+11-11 12:11:22.169  1000  1259  1415 I SystemConfig: Reading permissions from /apex/com.android.ipsec/etc/permissions/android.net.ipsec.ike.xml
+11-11 12:11:22.170  1000  1259  1415 I SystemConfig: Reading permissions from /apex/com.android.tethering/etc/permissions/privapp_allowlist_com.google.android.networkstack.tethering.xml
+11-11 12:11:22.170  1000  1259  1415 I SystemConfig: Reading permissions from /apex/com.android.apex.cts.shim/etc/permissions/signature-permission-allowlist.xml
+11-11 12:11:22.171  1000  1259  1415 I SystemConfig: Reading permissions from /apex/com.android.cellbroadcast/etc/permissions/privapp_allowlist_com.google.android.cellbroadcastreceiver.xml
+11-11 12:11:22.172  1000  1259  1415 I SystemConfig: Reading permissions from /apex/com.android.cellbroadcast/etc/permissions/privapp_allowlist_com.google.android.cellbroadcastservice.xml
+11-11 12:11:22.174  1000  1259  1415 I SystemConfig: Reading permissions from /apex/com.android.extservices/etc/permissions/privapp_allowlist_com.google.android.ext.services.xml
+11-11 12:11:22.175  1000  1259  1415 I SystemConfig: Reading permissions from /apex/com.android.healthfitness/etc/permissions/privapp_allowlist_com.google.android.healthconnect.controller.xml
+11-11 12:11:22.176  1000  1259  1415 I SystemConfig: Reading permissions from /apex/com.android.mediaprovider/etc/permissions/privapp_allowlist_com.google.android.providers.media.module.xml
+11-11 12:11:22.178  1000  1259  1415 I SystemConfig: Reading permissions from /apex/com.android.mediaprovider/etc/permissions/privapp_allowlist_com.google.android.photopicker.xml
+11-11 12:11:22.191  1000  1259  1259 W PowerProfile: ambient.on is deprecated! Use ambient.on.display0 instead.
+11-11 12:11:22.191  1000  1259  1259 W PowerProfile: screen.on is deprecated! Use screen.on.display0 instead.
+11-11 12:11:22.191  1000  1259  1259 W PowerProfile: screen.full is deprecated! Use screen.full.display0 instead.
+11-11 12:11:22.191  1000  1259  1259 W ModemPowerProfile: getAverageBatteryDrainMaH called with unexpected key: 0x0, drain:SLEEP,RAT:DEFAULT
+11-11 12:11:22.191  1000  1259  1259 W ModemPowerProfile: getAverageBatteryDrainMaH called with unexpected key: 0x10000000, drain:IDLE,RAT:DEFAULT
+11-11 12:11:22.191  1000  1259  1259 W ModemPowerProfile: getAverageBatteryDrainMaH called with unexpected key: 0x20000000, drain:RX,RAT:DEFAULT
+11-11 12:11:22.191  1000  1259  1259 W ModemPowerProfile: getAverageBatteryDrainMaH called with unexpected key: 0x30000000, drain:TX,level:0,RAT:DEFAULT
+11-11 12:11:22.191  1000  1259  1259 W ModemPowerProfile: getAverageBatteryDrainMaH called with unexpected key: 0x31000000, drain:TX,level:1,RAT:DEFAULT
+11-11 12:11:22.191  1000  1259  1259 W ModemPowerProfile: getAverageBatteryDrainMaH called with unexpected key: 0x32000000, drain:TX,level:2,RAT:DEFAULT
+11-11 12:11:22.191  1000  1259  1259 W ModemPowerProfile: getAverageBatteryDrainMaH called with unexpected key: 0x33000000, drain:TX,level:3,RAT:DEFAULT
+11-11 12:11:22.191  1000  1259  1259 W ModemPowerProfile: getAverageBatteryDrainMaH called with unexpected key: 0x34000000, drain:TX,level:4,RAT:DEFAULT
+11-11 12:11:22.197  1000  1259  1259 D BatteryStatsImpl: Reading daily items from /data/system/batterystats-daily.xml
+11-11 12:11:22.236  1000  1259  1259 I IntentFirewall: Read new rules (A:0 B:0 S:0)
+11-11 12:11:22.238  1000  1259  1259 D OomAdjuster: Not killing cached processes
+11-11 12:11:22.240  1000  1259  1259 D AppOps  : AppOpsService published
+11-11 12:11:22.242  1000  1259  1298 W android.permission.PermissionManager: Missing ActivityManager; assuming 1047 does not hold android.permission.MANAGE_APP_OPS_MODES
+11-11 12:11:22.243  1000  1259  1259 D SystemServerTiming: StartDataLoaderManagerService
+11-11 12:11:22.243  1000  1259  1259 I SystemServiceManager: Starting com.android.server.pm.DataLoaderManagerService
+11-11 12:11:22.244  1000  1259  1259 D SystemServerTiming: StartIncrementalService
+11-11 12:11:22.249  1000  1259  1259 D SystemServerTiming: StartPowerManager
+11-11 12:11:22.249  1000  1259  1259 I SystemServiceManager: Starting com.android.server.power.PowerManagerService
+11-11 12:11:22.259  1000  1259  1259 D SystemServerTiming: StartThermalManager
+11-11 12:11:22.259  1000  1259  1259 I SystemServiceManager: Starting com.android.server.power.ThermalManagerService
+11-11 12:11:22.260  1000  1259  1259 D SystemServerTiming: InitPowerManagement
+11-11 12:11:22.261  1000  1259  1259 D SystemServerTiming: StartRecoverySystemService
+11-11 12:11:22.261  1000  1259  1259 I SystemServiceManager: Starting com.android.server.recoverysystem.RecoverySystemService$Lifecycle
+11-11 12:11:22.262  1000  1259  1259 I PackageWatchdog: Syncing state, reason: added new observer
+11-11 12:11:22.262  1000  1259  1259 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+11-11 12:11:22.262  1000  1259  1259 I PackageWatchdog: Cancelling state sync, nothing to sync
+11-11 12:11:22.262  1000  1259  1424 I PackageWatchdog: Saving observer state to file
+11-11 12:11:22.262  1000  1259  1259 D SystemServerTiming: StartLightsService
+11-11 12:11:22.262  1000  1259  1259 I SystemServiceManager: Starting com.android.server.lights.LightsService
+11-11 12:11:22.264  1000  1259  1259 D SystemServerTiming: StartDisplayOffloadService
+11-11 12:11:22.264  1000  1259  1259 D SystemServerTiming: StartDisplayManager
+11-11 12:11:22.264  1000  1259  1259 I SystemServiceManager: Starting com.android.server.display.DisplayManagerService
+11-11 12:11:22.270  1000  1259  1259 D SystemServerTiming: WaitForDisplay
+11-11 12:11:22.270  1000  1259  1259 I SystemServiceManager: Starting phase 100
+11-11 12:11:22.270  1000  1259  1259 D SystemServerTiming: OnBootPhase_100
+11-11 12:11:22.270  1000  1259  1259 D SystemServerTiming: OnBootPhase_100_com.android.server.security.FileIntegrityService
+11-11 12:11:22.270  1000  1259  1259 D SystemServerTiming: OnBootPhase_100_com.android.server.pm.Installer
+11-11 12:11:22.270  1000  1259  1259 D SystemServerTiming: OnBootPhase_100_com.android.server.os.DeviceIdentifiersPolicyService
+11-11 12:11:22.270  1000  1259  1259 D SystemServerTiming: OnBootPhase_100_com.android.server.flags.FeatureFlagsService
+11-11 12:11:22.270  1000  1259  1259 D SystemServerTiming: OnBootPhase_100_com.android.server.uri.UriGrantsManagerService$Lifecycle
+11-11 12:11:22.270  1000  1259  1259 D SystemServerTiming: OnBootPhase_100_com.android.server.powerstats.PowerStatsService
+11-11 12:11:22.270  1000  1259  1259 D SystemServerTiming: OnBootPhase_100_com.android.server.permission.access.AccessCheckingService
+11-11 12:11:22.270  1000  1259  1259 D SystemServerTiming: OnBootPhase_100_com.android.server.wm.ActivityTaskManagerService$Lifecycle
+11-11 12:11:22.270  1000  1259  1259 D SystemServerTiming: OnBootPhase_100_com.android.server.am.ActivityManagerService$Lifecycle
+11-11 12:11:22.270  1000  1259  1259 D SystemServerTiming: OnBootPhase_100_com.android.server.pm.DataLoaderManagerService
+11-11 12:11:22.270  1000  1259  1259 D SystemServerTiming: OnBootPhase_100_com.android.server.power.PowerManagerService
+11-11 12:11:22.270  1000  1259  1259 D SystemServerTiming: OnBootPhase_100_com.android.server.power.ThermalManagerService
+11-11 12:11:22.271  1000  1259  1259 D SystemServerTiming: OnBootPhase_100_com.android.server.recoverysystem.RecoverySystemService$Lifecycle
+11-11 12:11:22.271  1000  1259  1259 D SystemServerTiming: OnBootPhase_100_com.android.server.lights.LightsService
+11-11 12:11:22.271  1000  1259  1259 D SystemServerTiming: OnBootPhase_100_com.android.server.display.DisplayManagerService
+11-11 12:11:22.275  1000  1259  1411 E LocalDisplayAdapter: Can't find display mode with id -1
+11-11 12:11:22.275  1000  1259  1411 W LocalDisplayAdapter: DisplayModeSpecs base mode no longer available, using currently active mode.
+11-11 12:11:22.276  1000  1259  1411 E DisplayManagerService: Default display is null for info request from uid 1000
+11-11 12:11:22.278  1000  1259  1411 W DisplayDeviceConfig: RefreshRateThrottling: map not found
+11-11 12:11:22.310  1000  1259  1411 I DisplayDeviceRepository: Display device added: DisplayDeviceInfo{"Built-in Screen": uniqueId="local:4619827677550801152", 1080 x 2400, modeId 2, renderFrameRate 90.0, hasArrSupport false, defaultModeId 2, userPreferredModeId -1, supportedModes [{id=1, width=1080, height=2400, fps=60.0, vsync=60.0, synthetic=false, alternativeRefreshRates=[90.0], supportedHdrTypes=[2, 3, 4]}, {id=2, width=1080, height=2400, fps=90.0, vsync=90.0, synthetic=false, alternativeRefreshRates=[60.0], supportedHdrTypes=[2, 3, 4]}], colorMode 0, supportedColorModes [0, 7, 9], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[2, 3, 4], mMaxLuminance=800.0, mMaxAverageLuminance=120.0, mMinLuminance=5.0E-4}, isForceSdr false, allmSupported false, gameContentTypeSupported false, density 420, 409.432 x 411.891 dpi, appVsyncOff 6233333, presDeadline 11500000, cutout DisplayCutout{insets=Rect(0, 128 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(492, 0 - 610, 128), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1080 displayHeight=2400 physicalDisplayWidth=1080 physicalDisplayHeight=2400 density={2.625} cutoutSpec={M 507,64 a 33,33 0 1 0 66,0 33,33 0 1 0 -66,0 Z @left} rotation={0} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}} sideOverrides={}}, touch INTERNAL, rotation 0, type INTERNAL, address {port=0, model=0x401ceccbbbeef1}, deviceProductInfo DeviceProductInfo{name=Common Panel, manufacturerPnpId=GGL, productId=0, modelYear=null, manufactureDate=ManufactureDate{week=1, year=1990}, connectionToSinkType=0}, state UNKNOWN, committedState UNKNOWN, frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 1.0, brightnessDefault 0.17429718, hdrSdrRatio NaN, roundedCorners RoundedCorners{[RoundedCorner{position=TopLeft, radius=28, center=Point(28, 28)}, RoundedCorner{position=TopRight, radius=28, center=Point(1052, 28)}, RoundedCorner{position=BottomRight, radius=28, center=Point(1052, 2372)}, RoundedCorner{position=BottomLeft, radius=28, center=Point(28, 2372)}]}, FLAG_ALLOWED_TO_BE_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_TRUSTED, installOrientation 0, displayShape DisplayShape{ spec=-2047108559 displayWidth=1080 displayHeight=2400 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+11-11 12:11:22.312  1000  1259  1411 I LogicalDisplayMapper: Applying layout: [{dispId: 0(ON), displayGroupName: , addr: {port=0, model=0x401ceccbbbeef1}, mThermalBrightnessThrottlingMapId: null, mRefreshRateZoneId: null, mLeadDisplayId: -1, mLeadDisplayAddress: null, mThermalRefreshRateThrottlingMapId: null, mPowerThrottlingMapId: null}], Previous layout: null
+11-11 12:11:22.314  1000  1259  1411 I LogicalDisplayMapper: Setting new display group 0 for display 0, from previous group: null
+11-11 12:11:22.323  1000  1259  1259 W SystemServiceManager: Service com.android.server.display.DisplayManagerService took 52 ms in onBootPhase
+11-11 12:11:22.323  1000  1259  1259 D SystemServerTiming: StartDomainVerificationService
+11-11 12:11:22.325  1000  1259  1259 D SystemServerTiming: StartPackageManagerService
+11-11 12:11:22.325  1000  1259  1259 I Watchdog: Pausing HandlerChecker: main thread for reason: packagemanagermain. Pause count: 1
+11-11 12:11:22.325  1000  1259  1259 D PackageManagerTiming: create package manager
+11-11 12:11:22.328  1000  1259  1259 I boot_progress_pms_start: 14304
+11-11 12:11:22.328  1000  1259  1259 D PackageManagerTiming: createSubComponents
+11-11 12:11:22.336  1000  1259  1259 I UserManagerService: Upgrading users from userVersion 11 to 11
+11-11 12:11:22.340  1000  1259  1442 W ProcessCpuTracker: Failed to stat(/proc/1438): android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-11 12:11:22.340  1000  1259  1442 W ProcessCpuTracker: Skipping unknown process pid 1438
+11-11 12:11:22.340  1000  1259  1442 W ProcessCpuTracker: Failed to stat(/proc/1439): android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-11 12:11:22.340  1000  1259  1442 W ProcessCpuTracker: Skipping unknown process pid 1439
+11-11 12:11:22.347  1000  1259  1259 D PackageManagerTiming: get system config
+11-11 12:11:22.347  1000  1259  1259 D PackageManagerTiming: addSharedUsers
+11-11 12:11:22.349  1000  1259  1259 D SELinuxMMAC: Using policy file /system/etc/selinux/plat_mac_permissions.xml
+11-11 12:11:22.351  1000  1259  1259 D SELinuxMMAC: Using policy file /system_ext/etc/selinux/system_ext_mac_permissions.xml
+11-11 12:11:22.351  1000  1259  1259 D SELinuxMMAC: Using policy file /product/etc/selinux/product_mac_permissions.xml
+11-11 12:11:22.352  1000  1259  1259 D SELinuxMMAC: Using policy file /vendor/etc/selinux/vendor_mac_permissions.xml
+11-11 12:11:22.353  1000  1259  1259 D SELinuxMMAC: Using policy file /odm/etc/selinux/odm_mac_permissions.xml
+11-11 12:11:22.353  1000  1259  1259 D PackageManagerTiming: loadFallbacks
+11-11 12:11:22.356  1000  1259  1259 D PackageManagerTiming: read user settings
+11-11 12:11:22.413  1000  1259  1259 W android.permission.PermissionManager: Missing ActivityManager; assuming 1000 holds android.permission.SET_PREFERRED_APPLICATIONS
+11-11 12:11:22.414  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.devicelock
+11-11 12:11:22.421  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.tzdata6
+11-11 12:11:22.425  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.ondevicepersonalization
+11-11 12:11:22.428  1000  1259  1259 W PackageManager: No package known for package restrictions com.android.hardware.biometrics.face.virtual
+11-11 12:11:22.429  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.media.swcodec
+11-11 12:11:22.430  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.os.statsd
+11-11 12:11:22.430  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.widevine.nonupdatable
+11-11 12:11:22.431  1000  1259  1259 I service_manager_stats: [100,28,14407]
+11-11 12:11:22.431  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.mainline.primary.libs
+11-11 12:11:22.435  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.extservices
+11-11 12:11:22.438  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.healthfitness
+11-11 12:11:22.443  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.ipsec
+11-11 12:11:22.443  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.media
+11-11 12:11:22.444  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.compos
+11-11 12:11:22.445  1000  1259  1259 W PackageManager: No package known for package restrictions com.android.i18n
+11-11 12:11:22.447  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.appsearch
+11-11 12:11:22.448  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.configinfrastructure
+11-11 12:11:22.450  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.pixel.euicc.update
+11-11 12:11:22.451  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.cellbroadcast
+11-11 12:11:22.451  1000  1259  1259 W PackageManager: No package known for package restrictions com.android.apex.cts.shim
+11-11 12:11:22.451  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.resolv
+11-11 12:11:22.451  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.sdkext
+11-11 12:11:22.452  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.art
+11-11 12:11:22.453  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.uwb
+11-11 12:11:22.457  1000  1259  1259 W PackageManager: No package known for package restrictions com.android.hardware.biometrics.fingerprint.virtual
+11-11 12:11:22.457  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.runtime
+11-11 12:11:22.460  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.adservices
+11-11 12:11:22.466  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.scheduling
+11-11 12:11:22.467  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.mediaprovider
+11-11 12:11:22.469  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.permission
+11-11 12:11:22.471  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.profiling
+11-11 12:11:22.471  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.pixel.camera.hal
+11-11 12:11:22.478  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.neuralnetworks
+11-11 12:11:22.478  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.tethering
+11-11 12:11:22.479  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.btservices
+11-11 12:11:22.479  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.adbd
+11-11 12:11:22.479  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.rkpd
+11-11 12:11:22.479  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.virt
+11-11 12:11:22.479  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.wifi
+11-11 12:11:22.479  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.android.conscrypt
+11-11 12:11:22.483  1000  1259  1259 W PackageManager: No package known for package restrictions com.google.pixel.wifi.ext
+11-11 12:11:22.483  1000  1259  1259 W PackageManager: No package known for package restrictions com.android.nfcservices
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.shannon.qualifiednetworksservice on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.uvexposurereporter on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.internal.display.cutout.emulation.noCutout on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.omadm.trigger on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.carriersetup on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.systemui.clocks.metro on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.apps.betterbug on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.cts.priv.ctsshim on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.youtube on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.vzw.apnlib on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.internal.display.cutout.emulation.corner on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.ext.services on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.apps.weather on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.internal.display.cutout.emulation.double on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.overlay.pixelconfig2018 on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.overlay.pixelconfig2019 on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.overlay.pixelconfig2021 on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.carrierlocation on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.virtualization.vmlauncher on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.sdm.plugins.connmo on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.googlequicksearchbox on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.verizon.mips.services on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.flipendo.auto_generated_rro_vendor__ on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.pixelsystemservice on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.googlequicksearchbox.nga_resources on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.pixel.livewallpaper on user 0
+11-11 12:11:22.488  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.onetimeinitializer on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.ext.shared on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.nfc.overlay on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.hbmsvmanager on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.euiccoverlay on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.federatedcompute on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.apps.diagnosticstool on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.euiccpixel.permissions on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.euiccpixel on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.server.deviceconfig.resources on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.flipendo on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.settings.overlay.gb7n6 on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.storagemanager.auto_generated_rro_product__ on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.providers.telephony.auto_generated_characteristics_rro on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.simappdialog.auto_generated_rro_product__ on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.safetyregulatoryinfo.auto_generated_rro_product__ on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.omadm.service.auto_generated_rro_product__ on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.externalstorage on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.htmlviewer on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.nfc.overlay.common on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.companiondevicemanager on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.health.connect.backuprestore on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.systemui.auto_generated_rro_product__ on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.apps.messaging on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.soundpicker on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.systemui.overlay.pixelbatteryhealthconfig on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.hbmsvmanager.auto_generated_rro_product__ on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package android.autoinstalls.config.google.nexus on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.apps.scone.overlays on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.configupdater on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.providers.media.module on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.systemui.clocks.bignum on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.overlay.udfpsoverlay on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.wifi.resources.pixel on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.overlay.googlewebview on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.apps.safetyhub on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.factoryota on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.healthconnect.overlay on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.systemui.plugin.globalactions.wallet on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.ar.core on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.apps.emojiwallpaper on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.hotspot2.osulogin on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.vending on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.pacprocessor on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.simappdialog on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.cellbroadcastreceiver.overlay.pixel on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.adservices.api on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.systemui.clocks.growth on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.overlay.pixelconfig2019midyear on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.yadayada on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.internal.display.cutout.emulation.hole on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.internal.display.cutout.emulation.tall on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.networkstack.overlay on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.certinstaller on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.marvin.talkback on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.connectivity.resources.overlay on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.internal.systemui.navbar.threebutton on user 0
+11-11 12:11:22.489  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.apps.work.oobconfig on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.hotwordenrollment.xgoogle on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.pixel.setupwizard on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.grilservice on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.sdksandbox on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.egg on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.pixel.avatarpicker on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.backupconfirm on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.settings.auto_generated_rro_vendor__ on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.systemui.auto_generated_rro_vendor__ on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.deskclock on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.systemui.clocks.numoverlap on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.as on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.gm on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.carrier on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.systemui.clocks.weather on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.turboadapter on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.systemui.clocks.calligraphy on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.managedprovisioning.overlay on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.systemui.accessibility.accessibilitymenu on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.permissioncontroller on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.setupwizard on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.networkstack.tethering.overlay2021 on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.sharedstoragebackup on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.verizon.services on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.euicc on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.printspooler on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.hotwordenrollment.okgoogle on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.sdm.plugins.diagmon on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.dreams.basic on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.aicore on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.providers.settings.auto_generated_rro_product__ on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.as.oss on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.traceur.auto_generated_rro_product__ on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.apps.wellbeing on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.devicelockcontroller on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.dialer on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.bips on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.audio.hearing.visualization.accessibility.scribe on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.apps.nbu.files on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.captiveportallogin on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.flipendo.auto_generated_rro_product__ on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.accessibility.soundamplifier on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.shannon.rcsservice on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package android.auto_generated_characteristics_rro on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.appsearch.apk on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.ambient.streaming on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.musicfx on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.ons.auto_generated_rro_vendor__ on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.devicediagnostics.auto_generated_rro_vendor__ on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.apps.docs on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.apps.tips on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.documentsui.theme.pixel on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.modulemetadata on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.avatarpicker on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.microdroid.empty_payload on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.virtualization.terminal on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.markup on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.cellbroadcastreceiver on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.webview on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.apps.carrier.log on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.rkpdapp on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.contacts on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.server.telecom.auto_generated_rro_product__ on user 0
+11-11 12:11:22.490  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.phone.auto_generated_characteristics_rro on user 0
+11-11 12:11:22.491  1000  1259  1259 W PackageSettings: Missing permission state for package com.google.android.overlay.googleconfig on user 0
+11-11 12:11:22.491  1000  1259  1259 W PackageSettings: Missing permission state for package com.android.systemui.clocks.inflate on user 0

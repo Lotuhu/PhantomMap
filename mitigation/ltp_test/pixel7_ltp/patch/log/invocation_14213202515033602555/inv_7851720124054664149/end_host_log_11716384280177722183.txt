@@ -1,0 +1,30 @@
+09-29 19:06:21 D/PrettyPrintDelimiter: 
+============================
+===== Result Reporters =====
+============================
+09-29 19:06:21 D/FileUtil: Creating temp file at /tmp/atest_result_lotus/20250929_183223__wrm1700/log/invocation_14213202515033602555/inv_7851720124054664149 with prefix "event-logs_" suffix ".txt"
+09-29 19:06:21 I/LogFileSaver: Saved log file /tmp/atest_result_lotus/20250929_183223__wrm1700/log/invocation_14213202515033602555/inv_7851720124054664149/event-logs_11037977931581876268.txt. [size=120891, elapsed=0ms]
+09-29 19:06:21 D/FileUtil: Creating temp file at /tmp/atest_result_lotus/20250929_183223__wrm1700/log/invocation_14213202515033602555/inv_7851720124054664149 with prefix "passed_tests_" suffix ".txt"
+09-29 19:06:21 I/LogFileSaver: Saved log file /tmp/atest_result_lotus/20250929_183223__wrm1700/log/invocation_14213202515033602555/inv_7851720124054664149/passed_tests_2594733349161603756.txt. [size=113050, elapsed=0ms]
+09-29 19:06:21 I/SuiteResultReporter: 
+============================================
+================= Results ==================
+=============== Consumed Time ==============
+    arm64-v8a vts_ltp_test_arm_64: 29m 12s
+Total aggregated tests run time: 29m 12s
+============== TOP 1 Slow Modules ==============
+    arm64-v8a vts_ltp_test_arm_64: 0.83 tests/sec [1462 tests / 1752226 msec]
+============== Modules Preparation Times ==============
+    arm64-v8a vts_ltp_test_arm_64 => prep = 273809 ms || clean = 10015 ms
+Total preparation time: 4m 33s  ||  Total tear down time: 10s
+=======================================================
+=============== Summary ===============
+Total Run time: 33m 46s
+1/1 modules completed
+Total Tests       : 1462
+PASSED            : 1075
+FAILED            : 75
+IGNORED           : 312
+============== End of Results ==============
+============================================
+

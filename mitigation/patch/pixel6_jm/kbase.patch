@@ -1,0 +1,199 @@
+diff -Naur mali_kbase_bck/mali_kbase_mem.c mali_kbase/mali_kbase_mem.c
+--- mali_kbase_bck/mali_kbase_mem.c	2025-06-12 17:04:05.001801021 +0800
++++ mali_kbase/mali_kbase_mem.c	2025-06-12 17:09:34.639662272 +0800
+@@ -3737,13 +3737,16 @@
+ 			kbase_unpin_user_buf_page(pages[i]);
+ 		return -ENOMEM;
+ 	}
++
+ 	/* The driver is allowed to create CPU mappings now that physical pages
+ 	 * have been pinned. Update physical allocation in a consistent way:
+ 	 * update the number of available physical pages and at the same time
+ 	 * fill the array of physical pages with tagged addresses.
+ 	 */
+-	for (i = 0; i < pinned_pages; i++)
++	for (i = 0; i < pinned_pages; i++){
++		__SetPageGpu(pages[i]);
+ 		pa[i] = as_tagged(page_to_phys(pages[i]));
++	}
+ 	alloc->nents = (size_t)pinned_pages;
+ 
+ 	return 0;
+@@ -3760,8 +3763,11 @@
+ 
+ 		WARN_ON(alloc->nents != alloc->imported.user_buf.nr_pages);
+ 
+-		for (i = 0; i < alloc->nents; i++)
+-		  kbase_unpin_user_buf_page(pages[i]);
++		for (i = 0; i < alloc->nents; i++){
++			if (PageGpu(pages[i]))
++				__ClearPageGpu(pages[i]);
++			kbase_unpin_user_buf_page(pages[i]);
++		}
+ 
+ 		alloc->nents = 0;
+ 	}
+@@ -3783,6 +3789,12 @@
+ 	dma_dir = write ? DMA_BIDIRECTIONAL : DMA_TO_DEVICE;
+ 	pinned_pages = reg->gpu_alloc->nents;
+ 
++	/*check whether the page is gpu page*/
++	for(int i = 0; i < pinned_pages; i++){
++			if(!PageGpu(pages[i])){
++				return -EINVAL;
++			}
++		}
+ 
+ 	/* Manual CPU cache synchronization.
+ 	 *
+diff -Naur mali_kbase_bck/mali_kbase_mem_linux.c mali_kbase/mali_kbase_mem_linux.c
+--- mali_kbase_bck/mali_kbase_mem_linux.c	2025-06-12 17:09:12.652621742 +0800
++++ mali_kbase/mali_kbase_mem_linux.c	2025-06-12 17:09:34.639662272 +0800
+@@ -1252,6 +1252,13 @@
+ 
+ 	kbase_remove_dma_buf_usage(kctx, alloc);
+ 
++	for (int i = 0; i < alloc->nents; i++) {
++		struct page *p = phys_to_page(as_phys_addr_t(pa[i]));
++		
++		if (PageGpu(p))
++			__ClearPageGpu(p);
++	}
++
+ 	memset(pa, 0xff, sizeof(*pa) * alloc->nents);
+ 	alloc->nents = 0;
+ }
+@@ -1303,8 +1310,11 @@
+ 			  "sg_dma_address(s)=%llx is not aligned to PAGE_SIZE\n",
+ 			  (unsigned long long)sg_dma_address(s));
+ 
+-		for (j = 0; (j < pages) && (count < reg->nr_pages); j++, count++)
+-			*pa++ = as_tagged(sg_dma_address(s) + (j << PAGE_SHIFT));
++		for (j = 0; (j < pages) && (count < reg->nr_pages); j++, count++) {
++			phys_addr_t paddr = sg_dma_address(s) + (j << PAGE_SHIFT);
++			__SetPageGpu(phys_to_page(paddr));
++			*pa++ = as_tagged(paddr);
++		}
+ 		WARN_ONCE(j < pages, "sg list from dma_buf_map_attachment > dma_buf->size=%zu\n",
+ 			  alloc->imported.umm.dma_buf->size);
+ 	}
+@@ -2514,6 +2524,16 @@
+ 	struct kbase_cpu_mapping *map;
+ 	int err = 0;
+ 
++	/* Check if the pages are GPU pages */
++	if (reg->cpu_alloc->type != KBASE_MEM_TYPE_ALIAS) {
++		for(int i = 0; i < reg->cpu_alloc->nents; i++){
++			if(!PageGpu(phys_to_page(reg->cpu_alloc->pages[i].tagged_addr))){
++				pr_info("[Potential Attack] PageGpu flag not set for page at PFN 0x%lx in kbase_cpu_mmap\n",(unsigned long)reg->cpu_alloc->pages[i].tagged_addr);
++				err = -EINVAL;
++				goto out;
++			}
++		}
++	}
+ 
+ 
+ 	map = kzalloc(sizeof(*map), GFP_KERNEL);
+@@ -2553,6 +2573,16 @@
+ 			goto out;
+ 		}
+ 
++		/* We need to check KBASE_MEM_TYPE_ALIAS page type here */
++		struct tagged_addr *tmp_pages = aliased->alloc->pages + aliased->offset;
++		for(int i = 0; i < aliased->length; i++){
++			if(!PageGpu(phys_to_page(tmp_pages[i].tagged_addr))){
++				pr_info("[Potential Attack] PageGpu flag not set for page at PFN 0x%lx in kbase_cpu_mmap\n",(unsigned long)tmp_pages[i].tagged_addr);
++				err = -EINVAL;
++				kfree(map);
++				goto out;
++			}
++		}
+ 	}
+ 
+ 	if (!(reg->flags & KBASE_REG_CPU_CACHED) &&
+diff -Naur mali_kbase_bck/mali_kbase_native_mgm.c mali_kbase/mali_kbase_native_mgm.c
+--- mali_kbase_bck/mali_kbase_native_mgm.c	2025-06-12 16:25:55.397240956 +0800
++++ mali_kbase/mali_kbase_native_mgm.c	2025-06-12 17:09:34.640662274 +0800
+@@ -69,7 +69,14 @@
+ 	CSTD_UNUSED(group_id);
+ 
+ 	struct page *page = alloc_pages(gfp_mask, order);
+-
++	if (page){
++		/* Should we need to clear the page ??? */
++		/* I think the page allocated from alloc_pages don't have type */
++		for(int i = 0; i < (1 << order); i++){
++			__SetPageGpu(page + i);
++			/*pr_info("page_type: %d\n", page->page_type);*/
++		}
++	}
+ 	return page;
+ }
+ 
+@@ -93,7 +100,18 @@
+ 	CSTD_UNUSED(mgm_dev);
+ 	CSTD_UNUSED(group_id);
+ 
+-
++	/* Clear Type here */
++	/**
++	 * When we free page to kernel, We should make sure that this page does not have any 
++	 * references on the gpu side and is not mapped to any user space.
++	 *
++	 * Call clear type here. This will check if the page has type or not and if it has map_count. 
++	 * If it has type, it will clear the type and free the page to kernel.
++	 * If it has map_count, maybe there is a bug here.
++	 */
++	for(int i = 0; i < (1 << order); i++){
++		__ClearPageGpu(page + i);
++	}
+ 	__free_pages(page, order);
+ }
+ 
+diff -Naur mali_kbase_bck/mmu/mali_kbase_mmu.c mali_kbase/mmu/mali_kbase_mmu.c
+--- mali_kbase_bck/mmu/mali_kbase_mmu.c	2025-06-12 16:26:14.753354164 +0800
++++ mali_kbase/mmu/mali_kbase_mmu.c	2025-06-12 17:09:34.640662274 +0800
+@@ -2398,6 +2398,12 @@
+ 	if (nr == 0)
+ 		return 0;
+ 
++	/*check whether the page is gpu page*/
++	if (!PageGpu(phys_to_page(base_phys_address))) {
++			pr_info("[Potential Attack] PageGpu flag not set for page at PFN 0x%lx in kbase_mmu_insert_single_page\n",
++				(unsigned long)PFN_DOWN(base_phys_address));
++			return -EINVAL;
++		}
+ 	
+ 	/* Convert to GPU_PAGE_SIZE units. */
+ 	insert_vpfn *= GPU_PAGES_PER_CPU_PAGE;
+@@ -2717,6 +2723,15 @@
+ 	if (nr == 0)
+ 		return 0;
+ 
++	/*check whether the page is gpu page*/
++	for (size_t i = 0; i < nr; i++) {
++		if (!PageGpu(phys_to_page(as_phys_addr_t(phys[i])))) {
++			pr_info("[Potential Attack] PageGpu flag not set for page at PFN 0x%lx in mmu_insert_pages_no_flush\n",
++				(unsigned long)PFN_DOWN(as_phys_addr_t(phys[i])));
++			dump_stack();
++			return -EINVAL;
++		}
++	}
+ 
+ 	/* Convert to GPU_PAGE_SIZE units. */
+ 	insert_vpfn *= GPU_PAGES_PER_CPU_PAGE;
+@@ -3683,6 +3698,14 @@
+ 	if (nr == 0)
+ 		return 0;
+ 
++	/* Check if the pages are GPU pages */
++	for (size_t i = 0; i < nr; i++) {
++		if (!PageGpu(phys_to_page(as_phys_addr_t(phys[i])))) {
++			pr_info("[Potential Attack] PageGpu flag not set for page at PFN 0x%lx\n",
++				(unsigned long)PFN_DOWN(as_phys_addr_t(phys[i])));
++			return -EINVAL;
++		}
++	}
+ 
+ 	/* Convert to GPU_PAGE_SIZE units. */
+ 	vpfn *= GPU_PAGES_PER_CPU_PAGE;

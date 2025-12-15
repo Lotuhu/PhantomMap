@@ -1,0 +1,137 @@
+09-29 18:32:35 V/NativeDevice: id on 27021FDH2000VU returned uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:su:s0
+
+==== END OF OUTPUT ====
+
+09-29 18:32:35 V/NativeDevice: stop on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:32:35 V/NativeDevice: ls "/data/local/tmp/ltp" on 27021FDH2000VU returned ls: /data/local/tmp/ltp: No such file or directory
+
+==== END OF OUTPUT ====
+
+09-29 18:32:35 V/NativeDevice: mkdir -p "/data/local/tmp/ltp" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:32:36 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:32:36 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:32:36 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest/ltp" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:32:36 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest/ltp/testcases" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:32:36 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest/ltp/testcases/data" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:32:36 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest/ltp/testcases/data/ld01" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:32:36 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest/ltp/testcases/data/mc_member" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:32:36 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest/ltp/testcases/data/binfmt_misc02" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:32:36 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest/ltp/testcases/data/ar01" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:32:37 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest/ltp/testcases/data/ima_kexec" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:32:37 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest/ltp/testcases/data/file01" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:32:38 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest/ltp/testcases/data/ima_policy" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:32:38 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest/ltp/testcases/data/rpc01" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:32:38 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest/ltp/testcases/data/lvm" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:32:38 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest/ltp/testcases/data/ima_keys" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:32:39 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest/ltp/testcases/data/unzip01" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:32:39 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest/ltp/testcases/data/ima_selinux" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:32:39 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest/ltp/testcases/bin" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:33:01 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest/ltp/testcases/bin/ftrace_stress" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:35:10 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest/ltp/runtest" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:35:14 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest64" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:35:14 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest64/ltp" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:35:14 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest64/ltp/testcases" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:35:15 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest64/ltp/testcases/data" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:35:15 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest64/ltp/testcases/data/ld01" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:35:15 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest64/ltp/testcases/data/mc_member" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:35:15 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest64/ltp/testcases/data/binfmt_misc02" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:35:15 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest64/ltp/testcases/data/ar01" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:35:16 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest64/ltp/testcases/data/ima_kexec" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:35:16 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest64/ltp/testcases/data/file01" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:35:17 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest64/ltp/testcases/data/ima_policy" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:35:17 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest64/ltp/testcases/data/rpc01" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:35:17 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest64/ltp/testcases/data/lvm" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:35:17 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest64/ltp/testcases/data/ima_keys" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:35:18 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest64/ltp/testcases/data/unzip01" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:35:18 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest64/ltp/testcases/data/ima_selinux" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:35:18 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest64/ltp/testcases/bin" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:35:33 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest64/ltp/testcases/bin/ftrace_stress" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 18:37:03 V/NativeDevice: mkdir -p "/data/local/tmp/ltp/DATA/nativetest64/ltp/runtest" on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 19:06:11 V/NativeDevice: rm -rf /data/local/tmp/ltp on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
+09-29 19:06:11 V/NativeDevice: start on 27021FDH2000VU returned 
+==== END OF OUTPUT ====
+
